@@ -1,0 +1,69 @@
+name: Ballast clock
+
+# Starts nightly.yml on time by dispatching it, because the scheduler stopped
+# starting it on time. From late November every cron in nightly.yml landed six to
+# twenty-four hours late, so most nights were refused as too late to decide. A
+# workflow_dispatch run is created by the API call that asks for it, not by the
+# scheduler, so it does not wait behind the late crons. See ballast/clock.py for
+# the measurements and the design.
+#
+# One job at a time keeps the clock. It sleeps until the next due instant (five
+# minutes and an hour after the close; an hour and three and a half hours after
+# the open; all derived from sessions.py, so they follow daylight saving and
+# early closes), dispatches nightly.yml, and after about five and a half hours
+# dispatches this workflow again with the instant it stopped at. GitHub lets the
+# GITHUB_TOKEN create a workflow_dispatch run, and no other kind.
+#
+# The cron below is only a restarter. A cron that lands while a job is alive
+# waits behind it in the concurrency group and is replaced by that job's
+# successor, so it costs nothing; one that lands after the chain broke restarts
+# it. However late the scheduler is, the chain is down at most until its next
+# cron lands, and nightly.yml's own crons still back up every night meanwhile.
+#
+# Cost: one runner, around the clock. Free on a public repository. On a private
+# one it would use roughly 44,000 Actions minutes a month.
+on:
+  schedule:
+    - cron: "17 */4 * * *"     # restarter only; see above
+  workflow_dispatch:
+    inputs:
+      since:
+        description: "instant the previous clock job stopped at (leave empty to start fresh)"
+        type: string
+        required: false
+        default: ""
+
+concurrency:
+  group: ballast-clock         # one clock at a time; a newer waiter replaces an older
+  cancel-in-progress: false
+
+permissions:
+  actions: write               # to dispatch nightly.yml and this workflow
+  contents: read
+
+jobs:
+  keep-time:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+
+      # The runner's own python3 is enough: ballast.clock is stdlib only, and
+      # skipping setup-python keeps the hand-over gap short.
+      - name: Dispatch nightly.yml at each due instant
+        id: keep
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          BALLAST_REF: ${{ github.ref_name }}
+        run: python3 -m ballast.clock --since "${{ inputs.since }}"
+
+      # Runs even when the step above failed, so one failed dispatch cannot stop
+      # the clock. Not when cancelled: a cancelled job was replaced on purpose.
+      - name: Hand over to the next clock job
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SINCE: ${{ steps.keep.outputs.until }}
+        run: |
+          gh workflow run clock.yml --repo "$GITHUB_REPOSITORY" \
+            --ref "$GITHUB_REF_NAME" -f since="$SINCE"

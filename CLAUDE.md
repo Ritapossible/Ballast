@@ -298,6 +298,13 @@ datacenter IPs** and are not usable here.
     backfilled. Deciding twice is already a no-op, so a backup trigger costs nothing and
     can only rescue a night. `tools/check_coverage.py` fails the job when a due session has
     no decision - the job used to report success for having started.
+34b. **The crons are backups now; `clock.yml` keeps time.** From late November every
+    cron landed 6 to 24 hours late, so most nights were refused as too late. A
+    `workflow_dispatch` run is created by the API call, not the scheduler, so
+    `.github/workflows/clock.yml` sleeps in one job at a time, dispatches nightly.yml at
+    the instants `ballast/clock.py` derives from `sessions.py`, and re-dispatches itself
+    every ~5.5h. Its own cron only restarts a broken chain. Adding crons does not help:
+    they join the same late queue.
 
 35. **`ruff check .` and `mypy` must both be clean.** Config in `pyproject.toml`; CI
     installs them and the project never imports them, so "no runtime dependencies" stays
@@ -336,6 +343,9 @@ datacenter IPs** and are not usable here.
   Verifies the ledger chain, refreshes the coverage index and the reader-vs-calendar
   comparison, rebuilds the pages, commits `state/` and `docs/`. Crons are set
   for **EDT**; US clocks fall back 2026-11-01, after the competition ends.
+- `.github/workflows/clock.yml` — dispatches nightly.yml at close + 5 min and + 1h, and
+  open + 1h and + 3.5h, on trading days only (DST and early closes follow `sessions.py`).
+  One job runs at a time and hands over to the next; see rule 34b.
 - `.github/workflows/ci.yml` — tests on every push. The suite is network-free and key-free,
   so CI cannot go red because a third party rate-limited us.
 - **Repo secrets to set:** `QWEN_API_KEY`, `BALLAST_SECRET`. Without them the run still

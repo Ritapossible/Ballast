@@ -13,6 +13,11 @@ name: Ballast nightly
 # Times are UTC and the crons are set for EDT (US close 20:00Z, open 13:30Z).
 # US clocks fall back on 2026-11-01, after this competition ends.
 
+# These crons are now the BACKUP. From late November every one of them landed 6 to
+# 24 hours late, so clock.yml dispatches this workflow at the close and the open
+# instead (task: night / morning). The crons stay because a dispatched run that
+# was lost can still be rescued by one, and deciding twice is a no-op.
+#
 # GitHub treats schedules as best effort and has delayed this repository's by
 # 1h23m, 1h52m and 3h17m in one week. A settlement can always catch up - it grades
 # whatever is outstanding - but a night that is never decided cannot be recovered,
