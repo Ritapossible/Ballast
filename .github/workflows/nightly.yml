@@ -172,14 +172,6 @@ jobs:
           BALLAST_SECRET: ${{ secrets.BALLAST_SECRET }}
         run: python -m ballast.regrade
 
-      # The job used to report success for having started. A run that fired but
-      # produced nothing looked identical to one that worked, and the hole only
-      # showed up if somebody went looking. This fails the job - and sends the
-      # owner GitHub's failure mail - when a due session has no decision.
-      - name: Every due session has a decision on the chain
-        if: inputs.task != 'check'
-        run: python tools/check_coverage.py --days 10
-
       - name: Refresh measured facts and export the Bitget-schema log
         if: inputs.task != 'check'
         env:
@@ -336,3 +328,20 @@ jobs:
             git pull --rebase --autostash origin main || exit 1
           done
           exit 1
+
+      # The job used to report success for having started. A run that fired but
+      # produced nothing looked identical to one that worked, and the hole only
+      # showed up if somebody went looking. This fails the job - and sends the
+      # owner GitHub's failure mail - when a due session has no decision.
+      #
+      # It runs LAST, after the commit, and that order is the whole point. While
+      # it sat before the commit, one missed night failed every run for the next
+      # ten days before anything was saved: a run that decided a night in time,
+      # or settled one, was thrown away with the runner. In late November the
+      # scheduled runs began landing many hours late, 2026-11-30 was missed, and
+      # from then on every decision and settlement the job made was discarded,
+      # so each missed night guaranteed the next. The gate's job is to report a
+      # hole, never to make one.
+      - name: Every due session has a decision on the chain
+        if: inputs.task != 'check'
+        run: python tools/check_coverage.py --days 10
