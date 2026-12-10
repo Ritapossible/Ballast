@@ -197,12 +197,14 @@
    "typical_bp": 106.1
   },
   {
-   "fit": null,
-   "nights": 0,
+   "beta": 1.0,
+   "fit": true,
+   "nights": 28,
    "perp": "AMZUUSDT",
+   "r2": 0.992,
    "spot": "RAMZUUSDT",
    "ticker": "AMZU",
-   "why": "BitgetError"
+   "typical_bp": 224.2
   },
   {
    "beta": 0.99,
@@ -393,14 +395,12 @@
    "typical_bp": 57.0
   },
   {
-   "beta": 1.004,
-   "fit": true,
-   "nights": 28,
+   "fit": null,
+   "nights": 0,
    "perp": "BEUSDT",
-   "r2": 1.0,
    "spot": "RBEUSDT",
    "ticker": "BE",
-   "typical_bp": 559.8
+   "why": "BitgetError"
   },
   {
    "fit": null,
@@ -1189,12 +1189,14 @@
    "typical_bp": 116.3
   },
   {
-   "fit": null,
-   "nights": 0,
+   "beta": 1.018,
+   "fit": true,
+   "nights": 28,
    "perp": "GTLBUSDT",
+   "r2": 0.976,
    "spot": "RGTLBUSDT",
    "ticker": "GTLB",
-   "why": "BitgetError"
+   "typical_bp": 184.4
   },
   {
    "beta": 0.895,
@@ -1847,12 +1849,14 @@
    "typical_bp": 99.1
   },
   {
-   "fit": null,
-   "nights": 0,
+   "beta": 1.051,
+   "fit": true,
+   "nights": 28,
    "perp": "NOCUSDT",
+   "r2": 0.862,
    "spot": "RNOCUSDT",
    "ticker": "NOC",
-   "why": "BitgetError"
+   "typical_bp": 87.2
   },
   {
    "beta": 0.97,
@@ -2083,14 +2087,12 @@
    "typical_bp": 118.0
   },
   {
-   "beta": 1.004,
-   "fit": true,
-   "nights": 28,
+   "fit": null,
+   "nights": 0,
    "perp": "POETUSDT",
-   "r2": 0.993,
    "spot": "RPOETUSDT",
    "ticker": "POET",
-   "typical_bp": 382.5
+   "why": "BitgetError"
   },
   {
    "beta": 1.014,
@@ -2729,14 +2731,12 @@
    "typical_bp": 416.5
   },
   {
-   "beta": 1.0,
-   "fit": true,
-   "nights": 28,
+   "fit": null,
+   "nights": 0,
    "perp": "TXNUSDT",
-   "r2": 0.987,
    "spot": "RTXNUSDT",
    "ticker": "TXN",
-   "typical_bp": 179.9
+   "why": "BitgetError"
   },
   {
    "beta": 1.024,
