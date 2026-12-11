@@ -1,11 +1,11 @@
 {
- "built_on": "2026-12-11T18:13:14+00:00",
+ "built_on": "2026-12-11T21:34:59+00:00",
  "counts": {
   "agreed": 0,
   "checked": 0,
-  "decisions": 696,
+  "decisions": 708,
   "disagreed": 0,
-  "unknown": 696
+  "unknown": 708
  },
  "rows": [
   {
@@ -5574,6 +5574,102 @@
    "detail": "initialize returned no session id",
    "nasdaq": "no",
    "session": "2026-12-10",
+   "ticker": "TSLA"
+  },
+  {
+   "agree": false,
+   "bitget_mcp": "unknown",
+   "detail": "initialize returned no session id",
+   "nasdaq": "no",
+   "session": "2026-12-11",
+   "ticker": "ADBE"
+  },
+  {
+   "agree": false,
+   "bitget_mcp": "unknown",
+   "detail": "initialize returned no session id",
+   "nasdaq": "no",
+   "session": "2026-12-11",
+   "ticker": "AMD"
+  },
+  {
+   "agree": false,
+   "bitget_mcp": "unknown",
+   "detail": "initialize returned no session id",
+   "nasdaq": "no",
+   "session": "2026-12-11",
+   "ticker": "COIN"
+  },
+  {
+   "agree": false,
+   "bitget_mcp": "unknown",
+   "detail": "initialize returned no session id",
+   "nasdaq": "no",
+   "session": "2026-12-11",
+   "ticker": "COST"
+  },
+  {
+   "agree": false,
+   "bitget_mcp": "unknown",
+   "detail": "initialize returned no session id",
+   "nasdaq": "no",
+   "session": "2026-12-11",
+   "ticker": "MSFT"
+  },
+  {
+   "agree": false,
+   "bitget_mcp": "unknown",
+   "detail": "initialize returned no session id",
+   "nasdaq": "no",
+   "session": "2026-12-11",
+   "ticker": "MU"
+  },
+  {
+   "agree": false,
+   "bitget_mcp": "unknown",
+   "detail": "initialize returned no session id",
+   "nasdaq": "no",
+   "session": "2026-12-11",
+   "ticker": "NKE"
+  },
+  {
+   "agree": false,
+   "bitget_mcp": "unknown",
+   "detail": "initialize returned no session id",
+   "nasdaq": "no",
+   "session": "2026-12-11",
+   "ticker": "NVDA"
+  },
+  {
+   "agree": false,
+   "bitget_mcp": "unknown",
+   "detail": "initialize returned no session id",
+   "nasdaq": "no",
+   "session": "2026-12-11",
+   "ticker": "ORCL"
+  },
+  {
+   "agree": false,
+   "bitget_mcp": "unknown",
+   "detail": "initialize returned no session id",
+   "nasdaq": "no",
+   "session": "2026-12-11",
+   "ticker": "PLTR"
+  },
+  {
+   "agree": false,
+   "bitget_mcp": "unknown",
+   "detail": "initialize returned no session id",
+   "nasdaq": "no",
+   "session": "2026-12-11",
+   "ticker": "SPY"
+  },
+  {
+   "agree": false,
+   "bitget_mcp": "unknown",
+   "detail": "initialize returned no session id",
+   "nasdaq": "no",
+   "session": "2026-12-11",
    "ticker": "TSLA"
   }
  ],

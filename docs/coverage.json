@@ -1,7 +1,7 @@
 {
  "counts": {
   "covered": 303,
-  "fitted": 295,
+  "fitted": 294,
   "rtokens": 3091,
   "uncovered": 2788
  },
@@ -57,12 +57,14 @@
    "typical_bp": 63.2
   },
   {
-   "fit": null,
-   "nights": 0,
+   "beta": 1.079,
+   "fit": true,
+   "nights": 28,
    "perp": "ABNBUSDT",
+   "r2": 0.898,
    "spot": "RABNBUSDT",
    "ticker": "ABNB",
-   "why": "BitgetError"
+   "typical_bp": 157.4
   },
   {
    "beta": 1.074,
@@ -423,14 +425,12 @@
    "typical_bp": 209.8
   },
   {
-   "beta": 0.99,
-   "fit": true,
-   "nights": 28,
+   "fit": null,
+   "nights": 0,
    "perp": "BKNGUSDT",
-   "r2": 0.945,
    "spot": "RBKNGUSDT",
    "ticker": "BKNG",
-   "typical_bp": 121.8
+   "why": "BitgetError"
   },
   {
    "beta": 0.988,
@@ -853,14 +853,12 @@
    "typical_bp": 115.9
   },
   {
-   "beta": 1.0,
-   "fit": true,
-   "nights": 28,
+   "fit": null,
+   "nights": 0,
    "perp": "DRAMUSDT",
-   "r2": 1.0,
    "spot": "RDRAMUSDT",
    "ticker": "DRAM",
-   "typical_bp": 396.9
+   "why": "BitgetError"
   },
   {
    "beta": 0.97,
@@ -1113,12 +1111,14 @@
    "typical_bp": 278.2
   },
   {
-   "fit": null,
-   "nights": 0,
+   "beta": 1.025,
+   "fit": true,
+   "nights": 28,
    "perp": "GGLLUSDT",
+   "r2": 0.99,
    "spot": "RGGLLUSDT",
    "ticker": "GGLL",
-   "why": "BitgetError"
+   "typical_bp": 270.8
   },
   {
    "beta": 0.995,
@@ -1341,12 +1341,14 @@
    "typical_bp": 398.4
   },
   {
-   "fit": null,
-   "nights": 0,
+   "beta": 1.0,
+   "fit": true,
+   "nights": 28,
    "perp": "IRENUSDT",
+   "r2": 1.0,
    "spot": "RIRENUSDT",
    "ticker": "IREN",
-   "why": "BitgetError"
+   "typical_bp": 663.2
   },
   {
    "beta": 1.085,
@@ -2377,14 +2379,12 @@
    "typical_bp": 303.9
   },
   {
-   "beta": 1.02,
-   "fit": true,
-   "nights": 28,
+   "fit": null,
+   "nights": 0,
    "perp": "SMHUSDT",
-   "r2": 0.993,
    "spot": "RSMHUSDT",
    "ticker": "SMH",
-   "typical_bp": 233.4
+   "why": "BitgetError"
   },
   {
    "beta": 1.006,
@@ -2563,14 +2563,12 @@
    "typical_bp": 310.0
   },
   {
-   "beta": 0.999,
-   "fit": true,
-   "nights": 28,
+   "fit": null,
+   "nights": 0,
    "perp": "SSPCUSDT",
-   "r2": 0.997,
    "spot": "RSSPCUSDT",
    "ticker": "SSPC",
-   "typical_bp": 513.6
+   "why": "BitgetError"
   },
   {
    "beta": 0.99,
