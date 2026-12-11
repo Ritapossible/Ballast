@@ -1,7 +1,7 @@
 {
  "counts": {
   "covered": 303,
-  "fitted": 294,
+  "fitted": 297,
   "rtokens": 3091,
   "uncovered": 2788
  },
@@ -197,14 +197,12 @@
    "typical_bp": 103.7
   },
   {
-   "beta": 1.005,
-   "fit": true,
-   "nights": 28,
+   "fit": null,
+   "nights": 0,
    "perp": "AMZUUSDT",
-   "r2": 0.991,
    "spot": "RAMZUUSDT",
    "ticker": "AMZU",
-   "typical_bp": 202.3
+   "why": "BitgetError"
   },
   {
    "beta": 0.993,
@@ -425,12 +423,14 @@
    "typical_bp": 209.8
   },
   {
-   "fit": null,
-   "nights": 0,
+   "beta": 0.99,
+   "fit": true,
+   "nights": 28,
    "perp": "BKNGUSDT",
+   "r2": 0.945,
    "spot": "RBKNGUSDT",
    "ticker": "BKNG",
-   "why": "BitgetError"
+   "typical_bp": 121.8
   },
   {
    "beta": 0.988,
@@ -853,12 +853,14 @@
    "typical_bp": 115.9
   },
   {
-   "fit": null,
-   "nights": 0,
+   "beta": 1.0,
+   "fit": true,
+   "nights": 28,
    "perp": "DRAMUSDT",
+   "r2": 1.0,
    "spot": "RDRAMUSDT",
    "ticker": "DRAM",
-   "why": "BitgetError"
+   "typical_bp": 396.9
   },
   {
    "beta": 0.97,
@@ -2379,12 +2381,14 @@
    "typical_bp": 303.9
   },
   {
-   "fit": null,
-   "nights": 0,
+   "beta": 1.02,
+   "fit": true,
+   "nights": 28,
    "perp": "SMHUSDT",
+   "r2": 0.993,
    "spot": "RSMHUSDT",
    "ticker": "SMH",
-   "why": "BitgetError"
+   "typical_bp": 233.4
   },
   {
    "beta": 1.006,
@@ -2563,12 +2567,14 @@
    "typical_bp": 310.0
   },
   {
-   "fit": null,
-   "nights": 0,
+   "beta": 0.999,
+   "fit": true,
+   "nights": 28,
    "perp": "SSPCUSDT",
+   "r2": 0.997,
    "spot": "RSSPCUSDT",
    "ticker": "SSPC",
-   "why": "BitgetError"
+   "typical_bp": 513.6
   },
   {
    "beta": 0.99,
