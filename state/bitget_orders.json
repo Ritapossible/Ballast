@@ -1,7 +1,7 @@
 {
   "code": "00000",
   "msg": "success",
-  "requestTime": "1796996388662",
+  "requestTime": "1797003047897",
   "data": [
     {
       "orderId": "BAL1F91F3BE9E288DB2AE0C3836",
@@ -1275,8 +1275,8 @@
       "ballastDecidedBy": "model",
       "ballastSpotSymbol": "RNVDAUSDT",
       "ballastSlippageBp": 2.0,
-      "ballastBalanceChangeUsdt": null,
-      "ballastBalanceAfterUsdt": null,
+      "ballastBalanceChangeUsdt": "-2.1181",
+      "ballastBalanceAfterUsdt": "-186.1864",
       "paper": true
     },
     {
@@ -1304,8 +1304,8 @@
       "ballastDecidedBy": "model",
       "ballastSpotSymbol": "RCOSTUSDT",
       "ballastSlippageBp": 2.0,
-      "ballastBalanceChangeUsdt": null,
-      "ballastBalanceAfterUsdt": null,
+      "ballastBalanceChangeUsdt": "+0.5976",
+      "ballastBalanceAfterUsdt": "-185.5888",
       "paper": true
     }
   ],
