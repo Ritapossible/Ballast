@@ -1,5 +1,5 @@
 {
- "built_on": "2026-12-10T22:08:36+00:00",
+ "built_on": "2026-12-11T07:20:17+00:00",
  "check": {
   "matched": 243,
   "mismatched": [
@@ -26,8 +26,8 @@
   "recorded": 600,
   "rule": 244
  },
- "flip_value_added_bp": -3968.3,
- "flips_settled": 29,
+ "flip_value_added_bp": -3885.8,
+ "flips_settled": 30,
  "rows": [
   {
    "action": "HEDGE",
@@ -10600,10 +10600,10 @@
    "reasoning": "There are no scheduled earnings for ADBE in the overnight window, and the supplied headlines are commentary, valuation, or analyst-style discussion rather than a specific catalyst. No identifiable event appears likely to move this stock overnight.",
    "selector_affected": false,
    "session": "2026-11-25",
-   "settled": false,
+   "settled": true,
    "source": "recorded",
    "ticker": "ADBE",
-   "value_added_bp": null
+   "value_added_bp": 87.3
   },
   {
    "action": "NO_HEDGE",
@@ -10616,10 +10616,10 @@
    "reasoning": "",
    "selector_affected": false,
    "session": "2026-11-25",
-   "settled": false,
+   "settled": true,
    "source": "recorded",
    "ticker": "AMD",
-   "value_added_bp": null
+   "value_added_bp": -72.9
   },
   {
    "action": "NO_HEDGE",
@@ -10632,10 +10632,10 @@
    "reasoning": "The headlines show retrospective commentary and a small insider sale, not a specific overnight catalyst for COIN. With no scheduled earnings or identifiable high-impact event in the window, hedging is not justified.",
    "selector_affected": false,
    "session": "2026-11-25",
-   "settled": false,
+   "settled": true,
    "source": "recorded",
    "ticker": "COIN",
-   "value_added_bp": null
+   "value_added_bp": 65.9
   },
   {
    "action": "NO_HEDGE",
@@ -10648,10 +10648,10 @@
    "reasoning": "The headlines contain no scheduled earnings, guidance, legal, product, or other specific COST event during the overnight window. The COST item is general macro-linked commentary rather than an identifiable catalyst likely to move the stock tonight.",
    "selector_affected": false,
    "session": "2026-11-25",
-   "settled": false,
+   "settled": true,
    "source": "recorded",
    "ticker": "COST",
-   "value_added_bp": null
+   "value_added_bp": 51.5
   },
   {
    "action": "NO_HEDGE",
@@ -10664,10 +10664,10 @@
    "reasoning": "",
    "selector_affected": false,
    "session": "2026-11-25",
-   "settled": false,
+   "settled": true,
    "source": "recorded",
    "ticker": "MSFT",
-   "value_added_bp": null
+   "value_added_bp": 17.0
   },
   {
    "action": "NO_HEDGE",
@@ -10680,10 +10680,10 @@
    "reasoning": "",
    "selector_affected": false,
    "session": "2026-11-25",
-   "settled": false,
+   "settled": true,
    "source": "recorded",
    "ticker": "MU",
-   "value_added_bp": null
+   "value_added_bp": 244.8
   },
   {
    "action": "NO_HEDGE",
@@ -10696,10 +10696,10 @@
    "reasoning": "",
    "selector_affected": false,
    "session": "2026-11-25",
-   "settled": false,
+   "settled": true,
    "source": "recorded",
    "ticker": "NKE",
-   "value_added_bp": null
+   "value_added_bp": -28.3
   },
   {
    "action": "NO_HEDGE",
@@ -10712,10 +10712,10 @@
    "reasoning": "",
    "selector_affected": false,
    "session": "2026-11-25",
-   "settled": false,
+   "settled": true,
    "source": "recorded",
    "ticker": "NVDA",
-   "value_added_bp": null
+   "value_added_bp": -139.7
   },
   {
    "action": "NO_HEDGE",
@@ -10728,10 +10728,10 @@
    "reasoning": "",
    "selector_affected": false,
    "session": "2026-11-25",
-   "settled": false,
+   "settled": true,
    "source": "recorded",
    "ticker": "ORCL",
-   "value_added_bp": null
+   "value_added_bp": 50.5
   },
   {
    "action": "NO_HEDGE",
@@ -10744,10 +10744,10 @@
    "reasoning": "",
    "selector_affected": false,
    "session": "2026-11-25",
-   "settled": false,
+   "settled": true,
    "source": "recorded",
    "ticker": "PLTR",
-   "value_added_bp": null
+   "value_added_bp": 296.8
   },
   {
    "action": "NO_HEDGE",
@@ -10760,10 +10760,10 @@
    "reasoning": "The only supplied headline is an Nvidia-specific rating/governance item, and ratings commentary is not treated as a qualifying event. It does not identify a broad-market catalyst likely to move SPY materially overnight.",
    "selector_affected": false,
    "session": "2026-11-25",
-   "settled": false,
+   "settled": true,
    "source": "recorded",
    "ticker": "SPY",
-   "value_added_bp": null
+   "value_added_bp": 68.7
   },
   {
    "action": "NO_HEDGE",
@@ -10776,10 +10776,10 @@
    "reasoning": "The supplied headlines are valuation commentary and speculative merger discussion, not a specific identifiable overnight event for TSLA. The exchange calendar also shows no earnings in the window.",
    "selector_affected": false,
    "session": "2026-11-25",
-   "settled": false,
+   "settled": true,
    "source": "recorded",
    "ticker": "TSLA",
-   "value_added_bp": null
+   "value_added_bp": 343.1
   },
   {
    "action": "NO_HEDGE",
@@ -10792,10 +10792,10 @@
    "reasoning": "",
    "selector_affected": false,
    "session": "2026-11-27",
-   "settled": false,
+   "settled": true,
    "source": "recorded",
    "ticker": "ADBE",
-   "value_added_bp": null
+   "value_added_bp": -230.7
   },
   {
    "action": "NO_HEDGE",
@@ -10808,10 +10808,10 @@
    "reasoning": "",
    "selector_affected": false,
    "session": "2026-11-27",
-   "settled": false,
+   "settled": true,
    "source": "recorded",
    "ticker": "AMD",
-   "value_added_bp": null
+   "value_added_bp": 210.1
   },
   {
    "action": "NO_HEDGE",
@@ -10824,10 +10824,10 @@
    "reasoning": "The only supplied headline is investor opinion and comparative commentary, which is not a specific overnight catalyst. With no scheduled earnings or identifiable event in the window, there is no clear event-driven reason to hedge.",
    "selector_affected": false,
    "session": "2026-11-27",
-   "settled": false,
+   "settled": true,
    "source": "recorded",
    "ticker": "COIN",
-   "value_added_bp": null
+   "value_added_bp": -12.9
   },
   {
    "action": "NO_HEDGE",
@@ -10840,10 +10840,10 @@
    "reasoning": "",
    "selector_affected": false,
    "session": "2026-11-27",
-   "settled": false,
+   "settled": true,
    "source": "recorded",
    "ticker": "COST",
-   "value_added_bp": null
+   "value_added_bp": -70.4
   },
   {
    "action": "NO_HEDGE",
@@ -10856,10 +10856,10 @@
    "reasoning": "No scheduled earnings or MSFT-specific catalyst is identified for the overnight window. The supplied headlines are mostly price commentary and do not show an event likely to move the stock before the next open.",
    "selector_affected": false,
    "session": "2026-11-27",
-   "settled": false,
+   "settled": true,
    "source": "recorded",
    "ticker": "MSFT",
-   "value_added_bp": null
+   "value_added_bp": -5.5
   },
   {
    "action": "NO_HEDGE",
@@ -10872,10 +10872,10 @@
    "reasoning": "The supplied headlines contain only market commentary, price action, and options information, with no specific identifiable overnight event for Micron. There are no scheduled earnings in the window and no company-specific catalyst shown that can move MU tonight.",
    "selector_affected": false,
    "session": "2026-11-27",
-   "settled": false,
+   "settled": true,
    "source": "recorded",
    "ticker": "MU",
-   "value_added_bp": null
+   "value_added_bp": 647.7
   },
   {
    "action": "NO_HEDGE",
@@ -10888,10 +10888,10 @@
    "reasoning": "There are no scheduled earnings in the window and the headlines are retrospective, valuation, or analyst commentary rather than a specific identifiable catalyst. Nothing supplied indicates a concrete overnight event likely to move NKE.",
    "selector_affected": false,
    "session": "2026-11-27",
-   "settled": false,
+   "settled": true,
    "source": "recorded",
    "ticker": "NKE",
-   "value_added_bp": null
+   "value_added_bp": -241.1
   },
   {
    "action": "NO_HEDGE",
@@ -10904,10 +10904,10 @@
    "reasoning": "",
    "selector_affected": false,
    "session": "2026-11-27",
-   "settled": false,
+   "settled": true,
    "source": "recorded",
    "ticker": "NVDA",
-   "value_added_bp": null
+   "value_added_bp": -41.6
   },
   {
    "action": "NO_HEDGE",
@@ -10920,10 +10920,10 @@
    "reasoning": "The exchange calendar shows no earnings in the window, and the supplied headlines are only technical and analyst commentary rather than a specific identifiable event. There is no supported overnight catalyst for ORCL.",
    "selector_affected": false,
    "session": "2026-11-27",
-   "settled": false,
+   "settled": true,
    "source": "recorded",
    "ticker": "ORCL",
-   "value_added_bp": null
+   "value_added_bp": 338.4
   },
   {
    "action": "HEDGE",
@@ -10936,10 +10936,10 @@
    "reasoning": "A reported $300 million Poland defense AI deal is a specific company event that can move PLTR after the close and into the long weekend window. The headlines show the stock already reacted, but the news remains material and may continue to reprice while the underlying market is closed.",
    "selector_affected": false,
    "session": "2026-11-27",
-   "settled": false,
+   "settled": true,
    "source": "recorded",
    "ticker": "PLTR",
-   "value_added_bp": null
+   "value_added_bp": 82.5
   },
   {
    "action": "NO_HEDGE",
@@ -10952,10 +10952,10 @@
    "reasoning": "The supplied headlines contain only options pages and general commentary, with no scheduled earnings or specific identifiable catalyst for SPY over the window. General weekend risk exists, but no supplied event justifies buying a targeted hedge.",
    "selector_affected": false,
    "session": "2026-11-27",
-   "settled": false,
+   "settled": true,
    "source": "recorded",
    "ticker": "SPY",
-   "value_added_bp": null
+   "value_added_bp": 51.3
   },
   {
    "action": "NO_HEDGE",
@@ -10968,10 +10968,10 @@
    "reasoning": "No earnings or other scheduled identifiable event is indicated for the extended overnight window. The supplied headlines are market commentary and an unconfirmed M&A rumor, not a concrete event requiring a hedge.",
    "selector_affected": false,
    "session": "2026-11-27",
-   "settled": false,
+   "settled": true,
    "source": "recorded",
    "ticker": "TSLA",
-   "value_added_bp": null
+   "value_added_bp": 180.3
   },
   {
    "action": "NO_HEDGE",
