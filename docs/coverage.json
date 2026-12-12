@@ -1,9 +1,9 @@
 {
  "counts": {
   "covered": 303,
-  "fitted": 297,
-  "rtokens": 3091,
-  "uncovered": 2788
+  "fitted": 294,
+  "rtokens": 3090,
+  "uncovered": 2787
  },
  "covered": [
   {
@@ -67,14 +67,12 @@
    "typical_bp": 157.4
   },
   {
-   "beta": 1.074,
-   "fit": true,
-   "nights": 28,
+   "fit": null,
+   "nights": 0,
    "perp": "ACHRUSDT",
-   "r2": 0.962,
    "spot": "RACHRUSDT",
    "ticker": "ACHR",
-   "typical_bp": 276.6
+   "why": "BitgetError"
   },
   {
    "beta": 1.03,
@@ -197,12 +195,14 @@
    "typical_bp": 103.7
   },
   {
-   "fit": null,
-   "nights": 0,
+   "beta": 1.005,
+   "fit": true,
+   "nights": 28,
    "perp": "AMZUUSDT",
+   "r2": 0.991,
    "spot": "RAMZUUSDT",
    "ticker": "AMZU",
-   "why": "BitgetError"
+   "typical_bp": 202.3
   },
   {
    "beta": 0.993,
@@ -1833,14 +1833,12 @@
    "typical_bp": 103.7
   },
   {
-   "beta": 1.007,
-   "fit": true,
-   "nights": 28,
+   "fit": null,
+   "nights": 0,
    "perp": "NIOUSDT",
-   "r2": 0.977,
    "spot": "RNIOUSDT",
    "ticker": "NIO",
-   "typical_bp": 270.0
+   "why": "BitgetError"
   },
   {
    "beta": 0.988,
@@ -1884,11 +1882,11 @@
   },
   {
    "fit": null,
-   "nights": 3,
+   "nights": 0,
    "perp": "NVDUSDT",
    "spot": "RNVDUSDT",
    "ticker": "NVD",
-   "why": "too few paired nights"
+   "why": "BitgetError"
   },
   {
    "beta": 1.008,
@@ -2071,14 +2069,12 @@
    "typical_bp": 71.4
   },
   {
-   "beta": 1.065,
-   "fit": true,
-   "nights": 28,
+   "fit": null,
+   "nights": 0,
    "perp": "PGUSDT",
-   "r2": 0.902,
    "spot": "RPGUSDT",
    "ticker": "PG",
-   "typical_bp": 56.2
+   "why": "BitgetError"
   },
   {
    "beta": 1.008,
@@ -2807,14 +2803,12 @@
    "typical_bp": 371.6
   },
   {
-   "beta": 1.055,
-   "fit": true,
-   "nights": 28,
+   "fit": null,
+   "nights": 0,
    "perp": "VUSDT",
-   "r2": 0.883,
    "spot": "RVUSDT",
    "ticker": "V",
-   "typical_bp": 85.1
+   "why": "BitgetError"
   },
   {
    "beta": 1.038,
@@ -3026,7 +3020,7 @@
   }
  ],
  "hedge_cost_bp": 11.291999999999998,
- "measured_on": "2026-12-11",
+ "measured_on": "2026-12-12",
  "uncovered": [
   "AAGIY",
   "AAMI",
@@ -4132,7 +4126,6 @@
   "HEI",
   "HELE",
   "HEPS",
-  "HESAY",
   "HESM",
   "HE",
   "HFWA",
