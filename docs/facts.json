@@ -6,8 +6,8 @@
   "funding": {
     "max_bp": 3.06,
     "max_name": "NVDA",
-    "mean_bp": 0.8,
-    "measured_on": "2026-12-11",
+    "mean_bp": 0.81,
+    "measured_on": "2026-12-12",
     "min_bp": -0.19,
     "min_name": "COST",
     "names": 12,
@@ -15,7 +15,7 @@
   },
   "hedge_cost_bp": 11.3,
   "hedge_cost_gross_bp": 12.0,
-  "measured_on": "2026-12-11",
+  "measured_on": "2026-12-12",
   "median_r2": 0.982,
   "median_tail_cut_pct": 88,
   "oos": {
@@ -212,7 +212,7 @@
     "split": 0.7
   },
   "rtokens_hedgeable": 303,
-  "rtokens_total": 3091,
+  "rtokens_total": 3090,
   "tail": [
     {
       "name": "TSLA",
