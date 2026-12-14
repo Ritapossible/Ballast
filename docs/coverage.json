@@ -1,7 +1,7 @@
 {
  "counts": {
   "covered": 303,
-  "fitted": 291,
+  "fitted": 297,
   "rtokens": 3090,
   "uncovered": 2787
  },
@@ -267,12 +267,14 @@
    "typical_bp": 604.6
   },
   {
-   "fit": null,
-   "nights": 0,
+   "beta": 1.01,
+   "fit": true,
+   "nights": 28,
    "perp": "APPUSDT",
+   "r2": 0.993,
    "spot": "RAPPUSDT",
    "ticker": "APP",
-   "why": "BitgetError"
+   "typical_bp": 243.3
   },
   {
    "beta": 1.008,
@@ -305,12 +307,14 @@
    "typical_bp": 157.8
   },
   {
-   "fit": null,
-   "nights": 0,
+   "beta": 0.987,
+   "fit": true,
+   "nights": 28,
    "perp": "ASTSUSDT",
+   "r2": 0.998,
    "spot": "RASTSUSDT",
    "ticker": "ASTS",
-   "why": "BitgetError"
+   "typical_bp": 324.5
   },
   {
    "beta": 0.959,
@@ -611,12 +615,14 @@
    "typical_bp": 125.8
   },
   {
-   "fit": null,
-   "nights": 0,
+   "beta": 0.996,
+   "fit": true,
+   "nights": 28,
    "perp": "COHRUSDT",
+   "r2": 1.0,
    "spot": "RCOHRUSDT",
    "ticker": "COHR",
-   "why": "BitgetError"
+   "typical_bp": 581.2
   },
   {
    "beta": 1.0,
@@ -689,12 +695,14 @@
    "typical_bp": 279.6
   },
   {
-   "fit": null,
-   "nights": 0,
+   "beta": 0.995,
+   "fit": true,
+   "nights": 28,
    "perp": "CRDOUSDT",
+   "r2": 0.998,
    "spot": "RCRDOUSDT",
    "ticker": "CRDO",
-   "why": "BitgetError"
+   "typical_bp": 563.8
   },
   {
    "beta": 1.016,
@@ -1127,14 +1135,12 @@
    "typical_bp": 91.3
   },
   {
-   "beta": 1.003,
-   "fit": true,
-   "nights": 28,
+   "fit": null,
+   "nights": 0,
    "perp": "GLWUSDT",
-   "r2": 0.998,
    "spot": "RGLWUSDT",
    "ticker": "GLW",
-   "typical_bp": 308.1
+   "why": "BitgetError"
   },
   {
    "beta": 1.019,
@@ -1667,12 +1673,14 @@
    "typical_bp": 69.2
   },
   {
-   "fit": null,
-   "nights": 0,
+   "beta": 0.998,
+   "fit": true,
+   "nights": 28,
    "perp": "MPUSDT",
+   "r2": 0.987,
    "spot": "RMPUSDT",
    "ticker": "MP",
-   "why": "BitgetError"
+   "typical_bp": 248.2
   },
   {
    "beta": 0.913,
@@ -1943,12 +1951,14 @@
    "typical_bp": 276.5
   },
   {
-   "fit": null,
-   "nights": 0,
+   "beta": 0.997,
+   "fit": true,
+   "nights": 28,
    "perp": "ONDSUSDT",
+   "r2": 0.993,
    "spot": "RONDSUSDT",
    "ticker": "ONDS",
-   "why": "BitgetError"
+   "typical_bp": 335.0
   },
   {
    "beta": 0.999,
@@ -2471,12 +2481,14 @@
    "typical_bp": 859.9
   },
   {
-   "fit": null,
-   "nights": 0,
+   "beta": 0.095,
+   "fit": true,
+   "nights": 28,
    "perp": "SOXXUSDT",
+   "r2": 0.275,
    "spot": "RSOXXUSDT",
    "ticker": "SOXX",
-   "why": "BitgetError"
+   "typical_bp": 276.9
   },
   {
    "beta": 1.01,
