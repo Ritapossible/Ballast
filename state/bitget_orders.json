@@ -1,7 +1,7 @@
 {
   "code": "00000",
   "msg": "success",
-  "requestTime": "1797271226193",
+  "requestTime": "1797282845497",
   "data": [
     {
       "orderId": "BAL1F91F3BE9E288DB2AE0C3836",
@@ -1306,6 +1306,35 @@
       "ballastSlippageBp": 2.0,
       "ballastBalanceChangeUsdt": "+0.5976",
       "ballastBalanceAfterUsdt": "-185.5888",
+      "paper": true
+    },
+    {
+      "orderId": "BAL7561326DED4E21F6CE7F58D7",
+      "clientOid": "BAL7561326DED4E21F6CE7F58D7",
+      "symbol": "ORCLUSDT",
+      "productType": "USDT-FUTURES",
+      "marginCoin": "USDT",
+      "side": "sell",
+      "tradeSide": "open",
+      "orderType": "market",
+      "force": "gtc",
+      "price": "98.690258",
+      "priceAvg": "98.690258",
+      "size": "6.108506",
+      "baseVolume": "6.108506",
+      "quoteVolume": "602.8500",
+      "fee": "-0.361700",
+      "feeCoin": "USDT",
+      "status": "filled",
+      "cTime": "1797282316260",
+      "uTime": "1797282316260",
+      "ballastSession": "2026-12-14",
+      "ballastReason": "event reader judged HEDGE - earnings (high impact, confidence 78%)",
+      "ballastDecidedBy": "model",
+      "ballastSpotSymbol": "RORCLUSDT",
+      "ballastSlippageBp": 2.0,
+      "ballastBalanceChangeUsdt": null,
+      "ballastBalanceAfterUsdt": null,
       "paper": true
     }
   ],

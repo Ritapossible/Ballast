@@ -267,14 +267,12 @@
    "typical_bp": 604.6
   },
   {
-   "beta": 1.01,
-   "fit": true,
-   "nights": 28,
+   "fit": null,
+   "nights": 0,
    "perp": "APPUSDT",
-   "r2": 0.993,
    "spot": "RAPPUSDT",
    "ticker": "APP",
-   "typical_bp": 243.3
+   "why": "BitgetError"
   },
   {
    "beta": 1.008,
@@ -307,14 +305,12 @@
    "typical_bp": 157.8
   },
   {
-   "beta": 0.987,
-   "fit": true,
-   "nights": 28,
+   "fit": null,
+   "nights": 0,
    "perp": "ASTSUSDT",
-   "r2": 0.998,
    "spot": "RASTSUSDT",
    "ticker": "ASTS",
-   "typical_bp": 324.5
+   "why": "BitgetError"
   },
   {
    "beta": 0.959,
@@ -595,12 +591,14 @@
    "typical_bp": 480.5
   },
   {
-   "fit": null,
-   "nights": 0,
+   "beta": 1.02,
+   "fit": true,
+   "nights": 28,
    "perp": "CLSKUSDT",
+   "r2": 0.984,
    "spot": "RCLSKUSDT",
    "ticker": "CLSK",
-   "why": "BitgetError"
+   "typical_bp": 404.3
   },
   {
    "beta": 1.068,
@@ -613,14 +611,12 @@
    "typical_bp": 125.8
   },
   {
-   "beta": 0.996,
-   "fit": true,
-   "nights": 28,
+   "fit": null,
+   "nights": 0,
    "perp": "COHRUSDT",
-   "r2": 1.0,
    "spot": "RCOHRUSDT",
    "ticker": "COHR",
-   "typical_bp": 581.2
+   "why": "BitgetError"
   },
   {
    "beta": 1.0,
@@ -693,14 +689,12 @@
    "typical_bp": 279.6
   },
   {
-   "beta": 0.995,
-   "fit": true,
-   "nights": 28,
+   "fit": null,
+   "nights": 0,
    "perp": "CRDOUSDT",
-   "r2": 0.998,
    "spot": "RCRDOUSDT",
    "ticker": "CRDO",
-   "typical_bp": 563.8
+   "why": "BitgetError"
   },
   {
    "beta": 1.016,
@@ -1103,12 +1097,14 @@
    "typical_bp": 299.1
   },
   {
-   "fit": null,
-   "nights": 0,
+   "beta": 1.001,
+   "fit": true,
+   "nights": 28,
    "perp": "GFSUSDT",
+   "r2": 0.944,
    "spot": "RGFSUSDT",
    "ticker": "GFS",
-   "why": "BitgetError"
+   "typical_bp": 265.7
   },
   {
    "beta": 1.025,
@@ -1121,12 +1117,14 @@
    "typical_bp": 270.8
   },
   {
-   "fit": null,
-   "nights": 0,
+   "beta": 0.973,
+   "fit": true,
+   "nights": 28,
    "perp": "GILDUSDT",
+   "r2": 0.92,
    "spot": "RGILDUSDT",
    "ticker": "GILD",
-   "why": "BitgetError"
+   "typical_bp": 91.3
   },
   {
    "beta": 1.003,
@@ -1479,12 +1477,14 @@
    "typical_bp": 217.9
   },
   {
-   "fit": null,
-   "nights": 0,
+   "beta": 1.006,
+   "fit": true,
+   "nights": 28,
    "perp": "KTOSUSDT",
+   "r2": 0.966,
    "spot": "RKTOSUSDT",
    "ticker": "KTOS",
-   "why": "BitgetError"
+   "typical_bp": 179.0
   },
   {
    "beta": 1.073,
@@ -1667,14 +1667,12 @@
    "typical_bp": 69.2
   },
   {
-   "beta": 0.998,
-   "fit": true,
-   "nights": 28,
+   "fit": null,
+   "nights": 0,
    "perp": "MPUSDT",
-   "r2": 0.987,
    "spot": "RMPUSDT",
    "ticker": "MP",
-   "typical_bp": 248.2
+   "why": "BitgetError"
   },
   {
    "beta": 0.913,
@@ -1807,12 +1805,14 @@
    "typical_bp": 615.2
   },
   {
-   "fit": null,
-   "nights": 0,
+   "beta": 0.999,
+   "fit": true,
+   "nights": 28,
    "perp": "NETUSDT",
+   "r2": 0.987,
    "spot": "RNETUSDT",
    "ticker": "NET",
-   "why": "BitgetError"
+   "typical_bp": 215.3
   },
   {
    "beta": 1.029,
@@ -1943,14 +1943,12 @@
    "typical_bp": 276.5
   },
   {
-   "beta": 0.997,
-   "fit": true,
-   "nights": 28,
+   "fit": null,
+   "nights": 0,
    "perp": "ONDSUSDT",
-   "r2": 0.993,
    "spot": "RONDSUSDT",
    "ticker": "ONDS",
-   "typical_bp": 335.0
+   "why": "BitgetError"
   },
   {
    "beta": 0.999,
@@ -2023,12 +2021,14 @@
    "typical_bp": 125.5
   },
   {
-   "fit": null,
-   "nights": 0,
+   "beta": 1.012,
+   "fit": true,
+   "nights": 28,
    "perp": "PDDUSDT",
+   "r2": 0.995,
    "spot": "RPDDUSDT",
    "ticker": "PDD",
-   "why": "BitgetError"
+   "typical_bp": 138.9
   },
   {
    "beta": 0.994,
@@ -2471,14 +2471,12 @@
    "typical_bp": 859.9
   },
   {
-   "beta": 0.095,
-   "fit": true,
-   "nights": 28,
+   "fit": null,
+   "nights": 0,
    "perp": "SOXXUSDT",
-   "r2": 0.275,
    "spot": "RSOXXUSDT",
    "ticker": "SOXX",
-   "typical_bp": 276.9
+   "why": "BitgetError"
   },
   {
    "beta": 1.01,
@@ -2597,12 +2595,14 @@
    "typical_bp": 213.2
   },
   {
-   "fit": null,
-   "nights": 0,
+   "beta": 1.008,
+   "fit": true,
+   "nights": 28,
    "perp": "TEMUSDT",
+   "r2": 0.981,
    "spot": "RTEMUSDT",
    "ticker": "TEM",
-   "why": "BitgetError"
+   "typical_bp": 306.0
   },
   {
    "beta": 0.978,
