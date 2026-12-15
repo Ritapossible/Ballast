@@ -1,7 +1,7 @@
 {
  "counts": {
   "covered": 303,
-  "fitted": 293,
+  "fitted": 296,
   "rtokens": 3090,
   "uncovered": 2787
  },
@@ -287,12 +287,14 @@
    "typical_bp": 355.6
   },
   {
-   "fit": null,
-   "nights": 0,
+   "beta": 1.073,
+   "fit": true,
+   "nights": 28,
    "perp": "ARQQUSDT",
+   "r2": 0.934,
    "spot": "RARQQUSDT",
    "ticker": "ARQQ",
-   "why": "BitgetError"
+   "typical_bp": 403.9
   },
   {
    "beta": 1.006,
@@ -573,14 +575,12 @@
    "typical_bp": 132.4
   },
   {
-   "beta": 0.976,
-   "fit": true,
-   "nights": 28,
+   "fit": null,
+   "nights": 0,
    "perp": "CGNXUSDT",
-   "r2": 0.947,
    "spot": "RCGNXUSDT",
    "ticker": "CGNX",
-   "typical_bp": 153.0
+   "why": "BitgetError"
   },
   {
    "beta": 0.99,
@@ -1173,12 +1173,14 @@
    "typical_bp": 118.9
   },
   {
-   "fit": null,
-   "nights": 0,
+   "beta": 0.975,
+   "fit": true,
+   "nights": 28,
    "perp": "GPROUSDT",
+   "r2": 0.93,
    "spot": "RGPROUSDT",
    "ticker": "GPRO",
-   "why": "BitgetError"
+   "typical_bp": 270.3
   },
   {
    "beta": 0.993,
@@ -1441,14 +1443,12 @@
    "typical_bp": 74.2
   },
   {
-   "beta": 1.115,
-   "fit": true,
-   "nights": 28,
+   "fit": null,
+   "nights": 0,
    "perp": "KODUSDT",
-   "r2": 0.907,
    "spot": "RKODUSDT",
    "ticker": "KOD",
-   "typical_bp": 179.8
+   "why": "BitgetError"
   },
   {
    "beta": 0.973,
@@ -1771,12 +1771,14 @@
    "typical_bp": 469.6
   },
   {
-   "fit": null,
-   "nights": 0,
+   "beta": 0.956,
+   "fit": true,
+   "nights": 28,
    "perp": "MUFGUSDT",
+   "r2": 0.826,
    "spot": "RMUFGUSDT",
    "ticker": "MUFG",
-   "why": "BitgetError"
+   "typical_bp": 102.9
   },
   {
    "beta": 1.0,
@@ -2357,12 +2359,14 @@
    "typical_bp": 386.2
   },
   {
-   "fit": null,
-   "nights": 0,
+   "beta": 0.997,
+   "fit": true,
+   "nights": 28,
    "perp": "SKUUUSDT",
+   "r2": 0.999,
    "spot": "RSKUUUSDT",
    "ticker": "SKUU",
-   "why": "BitgetError"
+   "typical_bp": 795.4
   },
   {
    "beta": 0.995,
@@ -2425,12 +2429,14 @@
    "typical_bp": 161.3
   },
   {
-   "fit": null,
-   "nights": 0,
+   "beta": 0.109,
+   "fit": true,
+   "nights": 28,
    "perp": "SNXXUSDT",
+   "r2": 0.099,
    "spot": "RSNXXUSDT",
    "ticker": "SNXX",
-   "why": "BitgetError"
+   "typical_bp": 1184.4
   },
   {
    "beta": 0.995,
