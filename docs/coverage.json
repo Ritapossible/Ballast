@@ -1,7 +1,7 @@
 {
  "counts": {
   "covered": 303,
-  "fitted": 297,
+  "fitted": 293,
   "rtokens": 3090,
   "uncovered": 2787
  },
@@ -287,14 +287,12 @@
    "typical_bp": 355.6
   },
   {
-   "beta": 1.073,
-   "fit": true,
-   "nights": 28,
+   "fit": null,
+   "nights": 0,
    "perp": "ARQQUSDT",
-   "r2": 0.934,
    "spot": "RARQQUSDT",
    "ticker": "ARQQ",
-   "typical_bp": 403.9
+   "why": "BitgetError"
   },
   {
    "beta": 1.006,
@@ -337,12 +335,14 @@
    "typical_bp": 205.3
   },
   {
-   "fit": null,
-   "nights": 0,
+   "beta": 0.997,
+   "fit": true,
+   "nights": 28,
    "perp": "AVGOUSDT",
+   "r2": 1.0,
    "spot": "RAVGOUSDT",
    "ticker": "AVGO",
-   "why": "BitgetError"
+   "typical_bp": 332.1
   },
   {
    "fit": null,
@@ -1173,14 +1173,12 @@
    "typical_bp": 118.9
   },
   {
-   "beta": 0.975,
-   "fit": true,
-   "nights": 28,
+   "fit": null,
+   "nights": 0,
    "perp": "GPROUSDT",
-   "r2": 0.93,
    "spot": "RGPROUSDT",
    "ticker": "GPRO",
-   "typical_bp": 270.3
+   "why": "BitgetError"
   },
   {
    "beta": 0.993,
@@ -1773,14 +1771,12 @@
    "typical_bp": 469.6
   },
   {
-   "beta": 0.956,
-   "fit": true,
-   "nights": 28,
+   "fit": null,
+   "nights": 0,
    "perp": "MUFGUSDT",
-   "r2": 0.826,
    "spot": "RMUFGUSDT",
    "ticker": "MUFG",
-   "typical_bp": 102.9
+   "why": "BitgetError"
   },
   {
    "beta": 1.0,
@@ -2361,14 +2357,12 @@
    "typical_bp": 386.2
   },
   {
-   "beta": 0.997,
-   "fit": true,
-   "nights": 28,
+   "fit": null,
+   "nights": 0,
    "perp": "SKUUUSDT",
-   "r2": 0.999,
    "spot": "RSKUUUSDT",
    "ticker": "SKUU",
-   "typical_bp": 795.4
+   "why": "BitgetError"
   },
   {
    "beta": 0.995,
@@ -2431,14 +2425,12 @@
    "typical_bp": 161.3
   },
   {
-   "beta": 0.109,
-   "fit": true,
-   "nights": 28,
+   "fit": null,
+   "nights": 0,
    "perp": "SNXXUSDT",
-   "r2": 0.099,
    "spot": "RSNXXUSDT",
    "ticker": "SNXX",
-   "typical_bp": 1184.4
+   "why": "BitgetError"
   },
   {
    "beta": 0.995,
