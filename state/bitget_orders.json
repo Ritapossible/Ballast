@@ -1,7 +1,7 @@
 {
   "code": "00000",
   "msg": "success",
-  "requestTime": "1797347679630",
+  "requestTime": "1797348634754",
   "data": [
     {
       "orderId": "BAL1F91F3BE9E288DB2AE0C3836",
@@ -1333,8 +1333,8 @@
       "ballastDecidedBy": "model",
       "ballastSpotSymbol": "RORCLUSDT",
       "ballastSlippageBp": 2.0,
-      "ballastBalanceChangeUsdt": null,
-      "ballastBalanceAfterUsdt": null,
+      "ballastBalanceChangeUsdt": "-21.9498",
+      "ballastBalanceAfterUsdt": "-207.5385",
       "paper": true
     }
   ],
