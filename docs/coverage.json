@@ -1,223 +1,223 @@
 {
  "counts": {
   "covered": 303,
-  "fitted": 292,
+  "fitted": 297,
   "rtokens": 3090,
   "uncovered": 2787
  },
  "covered": [
   {
-   "beta": 1.015,
+   "beta": 1.014,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "AALUSDT",
-   "r2": 0.961,
+   "r2": 0.958,
    "spot": "RAALUSDT",
    "ticker": "AAL",
-   "typical_bp": 168.9
+   "typical_bp": 157.8
   },
   {
-   "beta": 1.0,
+   "beta": 0.996,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "AAOIUSDT",
    "r2": 0.999,
    "spot": "RAAOIUSDT",
    "ticker": "AAOI",
-   "typical_bp": 430.1
+   "typical_bp": 441.4
   },
   {
-   "beta": 1.009,
+   "beta": 1.016,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "AAPLUSDT",
-   "r2": 0.999,
+   "r2": 0.997,
    "spot": "RAAPLUSDT",
    "ticker": "AAPL",
-   "typical_bp": 68.7
+   "typical_bp": 74.1
   },
   {
-   "beta": 1.069,
+   "beta": 1.057,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "AAPUUSDT",
-   "r2": 0.987,
+   "r2": 0.982,
    "spot": "RAAPUUSDT",
    "ticker": "AAPU",
-   "typical_bp": 149.3
+   "typical_bp": 152.4
   },
   {
-   "beta": 0.95,
+   "beta": 0.96,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "ABBVUSDT",
-   "r2": 0.932,
+   "r2": 0.931,
    "spot": "RABBVUSDT",
    "ticker": "ABBV",
-   "typical_bp": 59.5
-  },
-  {
-   "beta": 1.066,
-   "fit": true,
-   "nights": 29,
-   "perp": "ABNBUSDT",
-   "r2": 0.878,
-   "spot": "RABNBUSDT",
-   "ticker": "ABNB",
-   "typical_bp": 145.8
-  },
-  {
-   "beta": 1.069,
-   "fit": true,
-   "nights": 29,
-   "perp": "ACHRUSDT",
-   "r2": 0.963,
-   "spot": "RACHRUSDT",
-   "ticker": "ACHR",
-   "typical_bp": 293.4
-  },
-  {
-   "beta": 1.018,
-   "fit": true,
-   "nights": 29,
-   "perp": "ADBEUSDT",
-   "r2": 0.993,
-   "spot": "RADBEUSDT",
-   "ticker": "ADBE",
-   "typical_bp": 150.2
-  },
-  {
-   "beta": 1.036,
-   "fit": true,
-   "nights": 29,
-   "perp": "ADIUSDT",
-   "r2": 0.99,
-   "spot": "RADIUSDT",
-   "ticker": "ADI",
-   "typical_bp": 226.3
-  },
-  {
-   "beta": 1.022,
-   "fit": true,
-   "nights": 29,
-   "perp": "AEHRUSDT",
-   "r2": 0.993,
-   "spot": "RAEHRUSDT",
-   "ticker": "AEHR",
-   "typical_bp": 696.9
-  },
-  {
-   "beta": 1.018,
-   "fit": true,
-   "nights": 29,
-   "perp": "AGPUUSDT",
-   "r2": 0.95,
-   "spot": "RAGPUUSDT",
-   "ticker": "AGPU",
-   "typical_bp": 432.6
-  },
-  {
-   "beta": 0.929,
-   "fit": true,
-   "nights": 29,
-   "perp": "AKAMUSDT",
-   "r2": 0.961,
-   "spot": "RAKAMUSDT",
-   "ticker": "AKAM",
-   "typical_bp": 132.6
+   "typical_bp": 72.7
   },
   {
    "beta": 1.02,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
+   "perp": "ABNBUSDT",
+   "r2": 0.815,
+   "spot": "RABNBUSDT",
+   "ticker": "ABNB",
+   "typical_bp": 132.4
+  },
+  {
+   "beta": 1.071,
+   "fit": true,
+   "nights": 28,
+   "perp": "ACHRUSDT",
+   "r2": 0.963,
+   "spot": "RACHRUSDT",
+   "ticker": "ACHR",
+   "typical_bp": 322.5
+  },
+  {
+   "beta": 1.012,
+   "fit": true,
+   "nights": 28,
+   "perp": "ADBEUSDT",
+   "r2": 0.994,
+   "spot": "RADBEUSDT",
+   "ticker": "ADBE",
+   "typical_bp": 160.6
+  },
+  {
+   "beta": 1.035,
+   "fit": true,
+   "nights": 28,
+   "perp": "ADIUSDT",
+   "r2": 0.989,
+   "spot": "RADIUSDT",
+   "ticker": "ADI",
+   "typical_bp": 229.7
+  },
+  {
+   "beta": 1.013,
+   "fit": true,
+   "nights": 28,
+   "perp": "AEHRUSDT",
+   "r2": 0.995,
+   "spot": "RAEHRUSDT",
+   "ticker": "AEHR",
+   "typical_bp": 659.5
+  },
+  {
+   "beta": 1.02,
+   "fit": true,
+   "nights": 28,
+   "perp": "AGPUUSDT",
+   "r2": 0.952,
+   "spot": "RAGPUUSDT",
+   "ticker": "AGPU",
+   "typical_bp": 455.3
+  },
+  {
+   "beta": 0.937,
+   "fit": true,
+   "nights": 28,
+   "perp": "AKAMUSDT",
+   "r2": 0.964,
+   "spot": "RAKAMUSDT",
+   "ticker": "AKAM",
+   "typical_bp": 181.4
+  },
+  {
+   "beta": 1.013,
+   "fit": true,
+   "nights": 28,
    "perp": "ALABUSDT",
-   "r2": 0.99,
+   "r2": 0.996,
    "spot": "RALABUSDT",
    "ticker": "ALAB",
-   "typical_bp": 427.7
-  },
-  {
-   "beta": 1.009,
-   "fit": true,
-   "nights": 29,
-   "perp": "AMATUSDT",
-   "r2": 0.997,
-   "spot": "RAMATUSDT",
-   "ticker": "AMAT",
-   "typical_bp": 271.5
-  },
-  {
-   "beta": 0.91,
-   "fit": true,
-   "nights": 29,
-   "perp": "AMCUSDT",
-   "r2": 0.957,
-   "spot": "RAMCUSDT",
-   "ticker": "AMC",
-   "typical_bp": 116.7
-  },
-  {
-   "beta": 1.006,
-   "fit": true,
-   "nights": 29,
-   "perp": "AMDUSDT",
-   "r2": 0.997,
-   "spot": "RAMDUSDT",
-   "ticker": "AMD",
-   "typical_bp": 326.5
-  },
-  {
-   "beta": 1.074,
-   "fit": true,
-   "nights": 29,
-   "perp": "AMGNUSDT",
-   "r2": 0.954,
-   "spot": "RAMGNUSDT",
-   "ticker": "AMGN",
-   "typical_bp": 78.9
-  },
-  {
-   "beta": 1.009,
-   "fit": true,
-   "nights": 29,
-   "perp": "AMKRUSDT",
-   "r2": 0.98,
-   "spot": "RAMKRUSDT",
-   "ticker": "AMKR",
-   "typical_bp": 266.1
-  },
-  {
-   "beta": 0.988,
-   "fit": true,
-   "nights": 29,
-   "perp": "AMZNUSDT",
-   "r2": 0.999,
-   "spot": "RAMZNUSDT",
-   "ticker": "AMZN",
-   "typical_bp": 106.5
+   "typical_bp": 424.9
   },
   {
    "beta": 1.008,
    "fit": true,
-   "nights": 29,
-   "perp": "AMZUUSDT",
-   "r2": 0.991,
-   "spot": "RAMZUUSDT",
-   "ticker": "AMZU",
-   "typical_bp": 235.6
+   "nights": 28,
+   "perp": "AMATUSDT",
+   "r2": 0.998,
+   "spot": "RAMATUSDT",
+   "ticker": "AMAT",
+   "typical_bp": 294.3
+  },
+  {
+   "beta": 0.911,
+   "fit": true,
+   "nights": 28,
+   "perp": "AMCUSDT",
+   "r2": 0.954,
+   "spot": "RAMCUSDT",
+   "ticker": "AMC",
+   "typical_bp": 120.6
   },
   {
    "beta": 1.001,
    "fit": true,
-   "nights": 29,
-   "perp": "ANETUSDT",
-   "r2": 0.977,
-   "spot": "RANETUSDT",
-   "ticker": "ANET",
-   "typical_bp": 308.7
+   "nights": 28,
+   "perp": "AMDUSDT",
+   "r2": 1.0,
+   "spot": "RAMDUSDT",
+   "ticker": "AMD",
+   "typical_bp": 304.5
   },
   {
-   "beta": 1.001,
+   "beta": 1.06,
+   "fit": true,
+   "nights": 28,
+   "perp": "AMGNUSDT",
+   "r2": 0.934,
+   "spot": "RAMGNUSDT",
+   "ticker": "AMGN",
+   "typical_bp": 79.7
+  },
+  {
+   "beta": 1.004,
+   "fit": true,
+   "nights": 28,
+   "perp": "AMKRUSDT",
+   "r2": 0.987,
+   "spot": "RAMKRUSDT",
+   "ticker": "AMKR",
+   "typical_bp": 246.0
+  },
+  {
+   "beta": 1.004,
+   "fit": true,
+   "nights": 28,
+   "perp": "AMZNUSDT",
+   "r2": 0.998,
+   "spot": "RAMZNUSDT",
+   "ticker": "AMZN",
+   "typical_bp": 103.7
+  },
+  {
+   "beta": 1.011,
+   "fit": true,
+   "nights": 28,
+   "perp": "AMZUUSDT",
+   "r2": 0.986,
+   "spot": "RAMZUUSDT",
+   "ticker": "AMZU",
+   "typical_bp": 202.3
+  },
+  {
+   "beta": 0.991,
+   "fit": true,
+   "nights": 28,
+   "perp": "ANETUSDT",
+   "r2": 0.992,
+   "spot": "RANETUSDT",
+   "ticker": "ANET",
+   "typical_bp": 290.3
+  },
+  {
+   "beta": 1.002,
    "fit": true,
    "nights": 17,
    "perp": "ANTUSDT",
@@ -227,124 +227,122 @@
    "typical_bp": 299.4
   },
   {
-   "beta": 1.018,
+   "beta": 1.022,
    "fit": true,
    "nights": 14,
    "perp": "ANTDUSDT",
-   "r2": 0.992,
+   "r2": 0.993,
    "spot": "RANTDUSDT",
    "ticker": "ANTD",
    "typical_bp": 555.2
   },
   {
-   "beta": 1.046,
+   "beta": 1.041,
    "fit": true,
    "nights": 14,
    "perp": "ANTOUSDT",
-   "r2": 0.962,
+   "r2": 0.961,
    "spot": "RANTOUSDT",
    "ticker": "ANTO",
    "typical_bp": 543.6
   },
   {
-   "beta": 1.086,
+   "beta": 1.1,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "APDUSDT",
-   "r2": 0.761,
+   "r2": 0.755,
    "spot": "RAPDUSDT",
    "ticker": "APD",
-   "typical_bp": 57.5
+   "typical_bp": 57.0
   },
   {
-   "beta": 1.018,
+   "beta": 1.016,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "APLDUSDT",
-   "r2": 0.993,
+   "r2": 0.996,
    "spot": "RAPLDUSDT",
    "ticker": "APLD",
-   "typical_bp": 582.4
+   "typical_bp": 604.6
+  },
+  {
+   "beta": 1.019,
+   "fit": true,
+   "nights": 28,
+   "perp": "APPUSDT",
+   "r2": 0.994,
+   "spot": "RAPPUSDT",
+   "ticker": "APP",
+   "typical_bp": 230.7
   },
   {
    "beta": 1.009,
    "fit": true,
-   "nights": 29,
-   "perp": "APPUSDT",
-   "r2": 0.992,
-   "spot": "RAPPUSDT",
-   "ticker": "APP",
-   "typical_bp": 233.7
-  },
-  {
-   "beta": 1.013,
-   "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "ARMUSDT",
-   "r2": 0.995,
+   "r2": 0.998,
    "spot": "RARMUSDT",
    "ticker": "ARM",
-   "typical_bp": 349.0
+   "typical_bp": 355.6
   },
   {
-   "beta": 1.071,
+   "beta": 1.073,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "ARQQUSDT",
-   "r2": 0.932,
+   "r2": 0.934,
    "spot": "RARQQUSDT",
    "ticker": "ARQQ",
-   "typical_bp": 396.2
+   "typical_bp": 403.9
   },
   {
-   "beta": 1.015,
+   "beta": 1.006,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "ASMLUSDT",
-   "r2": 0.994,
+   "r2": 0.996,
    "spot": "RASMLUSDT",
    "ticker": "ASML",
-   "typical_bp": 149.0
+   "typical_bp": 138.4
   },
   {
-   "beta": 0.985,
+   "beta": 0.987,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "ASTSUSDT",
-   "r2": 0.997,
+   "r2": 0.998,
    "spot": "RASTSUSDT",
    "ticker": "ASTS",
-   "typical_bp": 310.1
+   "typical_bp": 324.5
   },
   {
-   "beta": 0.958,
+   "beta": 0.957,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "ASXUSDT",
-   "r2": 0.986,
+   "r2": 0.987,
    "spot": "RASXUSDT",
    "ticker": "ASX",
-   "typical_bp": 410.5
+   "typical_bp": 420.1
   },
   {
-   "beta": 1.054,
+   "beta": 1.056,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "AVAVUSDT",
-   "r2": 0.951,
+   "r2": 0.946,
    "spot": "RAVAVUSDT",
    "ticker": "AVAV",
-   "typical_bp": 206.9
+   "typical_bp": 205.3
   },
   {
-   "beta": 0.999,
-   "fit": true,
-   "nights": 29,
+   "fit": null,
+   "nights": 0,
    "perp": "AVGOUSDT",
-   "r2": 0.998,
    "spot": "RAVGOUSDT",
    "ticker": "AVGO",
-   "typical_bp": 326.3
+   "why": "BitgetError"
   },
   {
    "fit": null,
@@ -355,1528 +353,1534 @@
    "why": "too few paired nights"
   },
   {
-   "beta": 1.001,
+   "beta": 1.0,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "AXTIUSDT",
    "r2": 0.999,
    "spot": "RAXTIUSDT",
    "ticker": "AXTI",
-   "typical_bp": 541.7
+   "typical_bp": 541.5
   },
   {
-   "beta": 1.069,
+   "beta": 1.05,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "BAUSDT",
-   "r2": 0.96,
+   "r2": 0.943,
    "spot": "RBAUSDT",
    "ticker": "BA",
-   "typical_bp": 82.1
+   "typical_bp": 81.8
   },
   {
-   "beta": 1.005,
+   "beta": 1.009,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "BABAUSDT",
    "r2": 0.998,
    "spot": "RBABAUSDT",
    "ticker": "BABA",
-   "typical_bp": 143.1
+   "typical_bp": 142.6
   },
   {
-   "beta": 0.95,
+   "beta": 0.947,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "BACUSDT",
-   "r2": 0.957,
+   "r2": 0.948,
    "spot": "RBACUSDT",
    "ticker": "BAC",
-   "typical_bp": 53.3
+   "typical_bp": 52.3
   },
   {
-   "beta": 1.008,
+   "beta": 1.004,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "BEUSDT",
-   "r2": 0.999,
+   "r2": 1.0,
    "spot": "RBEUSDT",
    "ticker": "BE",
-   "typical_bp": 503.7
-  },
-  {
-   "beta": 0.987,
-   "fit": true,
-   "nights": 12,
-   "perp": "BIDUUSDT",
-   "r2": 0.936,
-   "spot": "RBIDUUSDT",
-   "ticker": "BIDU",
-   "typical_bp": 126.5
-  },
-  {
-   "beta": 0.102,
-   "fit": true,
-   "nights": 29,
-   "perp": "BITOUSDT",
-   "r2": 0.172,
-   "spot": "RBITOUSDT",
-   "ticker": "BITO",
-   "typical_bp": 205.2
-  },
-  {
-   "beta": 1.124,
-   "fit": true,
-   "nights": 29,
-   "perp": "BKNGUSDT",
-   "r2": 0.935,
-   "spot": "RBKNGUSDT",
-   "ticker": "BKNG",
-   "typical_bp": 100.2
-  },
-  {
-   "beta": 0.98,
-   "fit": true,
-   "nights": 29,
-   "perp": "BLSHUSDT",
-   "r2": 0.94,
-   "spot": "RBLSHUSDT",
-   "ticker": "BLSH",
-   "typical_bp": 337.2
-  },
-  {
-   "beta": 1.009,
-   "fit": true,
-   "nights": 29,
-   "perp": "BMNRUSDT",
-   "r2": 0.998,
-   "spot": "RBMNRUSDT",
-   "ticker": "BMNR",
-   "typical_bp": 349.4
-  },
-  {
-   "beta": 1.013,
-   "fit": true,
-   "nights": 29,
-   "perp": "BNCUSDT",
-   "r2": 0.977,
-   "spot": "RBNCUSDT",
-   "ticker": "BNC",
-   "typical_bp": 346.4
-  },
-  {
-   "beta": 1.095,
-   "fit": true,
-   "nights": 29,
-   "perp": "BOTUSDT",
-   "r2": 0.945,
-   "spot": "RBOTUSDT",
-   "ticker": "BOT",
-   "typical_bp": 285.8
-  },
-  {
-   "beta": 0.985,
-   "fit": true,
-   "nights": 29,
-   "perp": "BOTZUSDT",
-   "r2": 0.971,
-   "spot": "RBOTZUSDT",
-   "ticker": "BOTZ",
-   "typical_bp": 109.2
-  },
-  {
-   "beta": 0.929,
-   "fit": true,
-   "nights": 29,
-   "perp": "BRKBUSDT",
-   "r2": 0.947,
-   "spot": "RBRKBUSDT",
-   "ticker": "BRKB",
-   "typical_bp": 57.8
-  },
-  {
-   "beta": 1.06,
-   "fit": true,
-   "nights": 29,
-   "perp": "BSPUSDT",
-   "r2": 0.972,
-   "spot": "RBSPUSDT",
-   "ticker": "BSP",
-   "typical_bp": 112.3
-  },
-  {
-   "beta": 1.135,
-   "fit": true,
-   "nights": 29,
-   "perp": "BUDUSDT",
-   "r2": 0.91,
-   "spot": "RBUDUSDT",
-   "ticker": "BUD",
-   "typical_bp": 92.4
-  },
-  {
-   "beta": 0.995,
-   "fit": true,
-   "nights": 29,
-   "perp": "BXUSDT",
-   "r2": 0.979,
-   "spot": "RBXUSDT",
-   "ticker": "BX",
-   "typical_bp": 82.3
-  },
-  {
-   "beta": 0.048,
-   "fit": true,
-   "nights": 29,
-   "perp": "BYDUSDT",
-   "r2": 0.012,
-   "spot": "RBYDUSDT",
-   "ticker": "BYD",
-   "typical_bp": 73.3
-  },
-  {
-   "beta": 1.022,
-   "fit": true,
-   "nights": 29,
-   "perp": "CATUSDT",
-   "r2": 0.993,
-   "spot": "RCATUSDT",
-   "ticker": "CAT",
-   "typical_bp": 176.5
-  },
-  {
-   "beta": 1.003,
-   "fit": true,
-   "nights": 29,
-   "perp": "CBRSUSDT",
-   "r2": 0.998,
-   "spot": "RCBRSUSDT",
-   "ticker": "CBRS",
-   "typical_bp": 332.1
-  },
-  {
-   "fit": null,
-   "nights": 0,
-   "perp": "CCLUSDT",
-   "spot": "RCCLUSDT",
-   "ticker": "CCL",
-   "why": "BitgetError"
-  },
-  {
-   "beta": 0.998,
-   "fit": true,
-   "nights": 29,
-   "perp": "CEGUSDT",
-   "r2": 0.98,
-   "spot": "RCEGUSDT",
-   "ticker": "CEG",
-   "typical_bp": 129.9
-  },
-  {
-   "beta": 0.984,
-   "fit": true,
-   "nights": 29,
-   "perp": "CGNXUSDT",
-   "r2": 0.946,
-   "spot": "RCGNXUSDT",
-   "ticker": "CGNX",
-   "typical_bp": 157.0
-  },
-  {
-   "beta": 0.993,
-   "fit": true,
-   "nights": 29,
-   "perp": "CIENUSDT",
-   "r2": 0.993,
-   "spot": "RCIENUSDT",
-   "ticker": "CIEN",
-   "typical_bp": 466.3
-  },
-  {
-   "beta": 1.031,
-   "fit": true,
-   "nights": 29,
-   "perp": "CLSKUSDT",
-   "r2": 0.983,
-   "spot": "RCLSKUSDT",
-   "ticker": "CLSK",
-   "typical_bp": 370.6
-  },
-  {
-   "beta": 1.082,
-   "fit": true,
-   "nights": 29,
-   "perp": "CMCSAUSDT",
-   "r2": 0.942,
-   "spot": "RCMCSAUSDT",
-   "ticker": "CMCSA",
-   "typical_bp": 129.4
-  },
-  {
-   "beta": 0.998,
-   "fit": true,
-   "nights": 29,
-   "perp": "COHRUSDT",
-   "r2": 0.999,
-   "spot": "RCOHRUSDT",
-   "ticker": "COHR",
-   "typical_bp": 578.8
-  },
-  {
-   "beta": 0.995,
-   "fit": true,
-   "nights": 29,
-   "perp": "COINUSDT",
-   "r2": 0.994,
-   "spot": "RCOINUSDT",
-   "ticker": "COIN",
-   "typical_bp": 224.0
-  },
-  {
-   "beta": 0.994,
-   "fit": true,
-   "nights": 29,
-   "perp": "CONLUSDT",
-   "r2": 0.996,
-   "spot": "RCONLUSDT",
-   "ticker": "CONL",
-   "typical_bp": 498.8
-  },
-  {
-   "beta": 1.048,
-   "fit": true,
-   "nights": 29,
-   "perp": "COPUSDT",
-   "r2": 0.96,
-   "spot": "RCOPUSDT",
-   "ticker": "COP",
-   "typical_bp": 126.0
-  },
-  {
-   "beta": 1.022,
-   "fit": true,
-   "nights": 29,
-   "perp": "CORZUSDT",
-   "r2": 0.964,
-   "spot": "RCORZUSDT",
-   "ticker": "CORZ",
-   "typical_bp": 406.8
-  },
-  {
-   "beta": 0.966,
-   "fit": true,
-   "nights": 29,
-   "perp": "COSTUSDT",
-   "r2": 0.971,
-   "spot": "RCOSTUSDT",
-   "ticker": "COST",
-   "typical_bp": 54.2
+   "typical_bp": 489.7
   },
   {
    "beta": 0.997,
    "fit": true,
-   "nights": 29,
-   "perp": "CPNGUSDT",
-   "r2": 0.967,
-   "spot": "RCPNGUSDT",
-   "ticker": "CPNG",
-   "typical_bp": 160.4
+   "nights": 12,
+   "perp": "BIDUUSDT",
+   "r2": 0.933,
+   "spot": "RBIDUUSDT",
+   "ticker": "BIDU",
+   "typical_bp": 135.9
   },
   {
-   "beta": 1.012,
+   "beta": 0.102,
    "fit": true,
-   "nights": 29,
-   "perp": "CRCLUSDT",
-   "r2": 0.997,
-   "spot": "RCRCLUSDT",
-   "ticker": "CRCL",
-   "typical_bp": 270.7
+   "nights": 28,
+   "perp": "BITOUSDT",
+   "r2": 0.176,
+   "spot": "RBITOUSDT",
+   "ticker": "BITO",
+   "typical_bp": 230.6
   },
   {
-   "beta": 1.003,
+   "beta": 1.055,
    "fit": true,
-   "nights": 29,
-   "perp": "CRDOUSDT",
-   "r2": 0.995,
-   "spot": "RCRDOUSDT",
-   "ticker": "CRDO",
-   "typical_bp": 559.6
+   "nights": 28,
+   "perp": "BKNGUSDT",
+   "r2": 0.858,
+   "spot": "RBKNGUSDT",
+   "ticker": "BKNG",
+   "typical_bp": 110.0
   },
   {
-   "beta": 1.023,
+   "beta": 0.976,
    "fit": true,
-   "nights": 29,
-   "perp": "CRMUSDT",
-   "r2": 0.984,
-   "spot": "RCRMUSDT",
-   "ticker": "CRM",
-   "typical_bp": 92.4
-  },
-  {
-   "beta": 0.977,
-   "fit": true,
-   "nights": 29,
-   "perp": "CRWDUSDT",
-   "r2": 0.989,
-   "spot": "RCRWDUSDT",
-   "ticker": "CRWD",
-   "typical_bp": 191.4
-  },
-  {
-   "beta": 1.008,
-   "fit": true,
-   "nights": 29,
-   "perp": "CRWVUSDT",
-   "r2": 0.999,
-   "spot": "RCRWVUSDT",
-   "ticker": "CRWV",
-   "typical_bp": 575.9
-  },
-  {
-   "beta": 1.0,
-   "fit": true,
-   "nights": 29,
-   "perp": "CSCOUSDT",
-   "r2": 0.976,
-   "spot": "RCSCOUSDT",
-   "ticker": "CSCO",
-   "typical_bp": 93.4
-  },
-  {
-   "beta": 1.008,
-   "fit": true,
-   "nights": 29,
-   "perp": "CSXUSDT",
-   "r2": 0.82,
-   "spot": "RCSXUSDT",
-   "ticker": "CSX",
-   "typical_bp": 42.0
-  },
-  {
-   "beta": 0.988,
-   "fit": true,
-   "nights": 29,
-   "perp": "CVNAUSDT",
-   "r2": 0.975,
-   "spot": "RCVNAUSDT",
-   "ticker": "CVNA",
-   "typical_bp": 192.9
-  },
-  {
-   "beta": -0.01,
-   "fit": true,
-   "nights": 29,
-   "perp": "CYPHUSDT",
-   "r2": 0.002,
-   "spot": "RCYPHUSDT",
-   "ticker": "CYPH",
-   "typical_bp": 583.4
+   "nights": 28,
+   "perp": "BLSHUSDT",
+   "r2": 0.943,
+   "spot": "RBLSHUSDT",
+   "ticker": "BLSH",
+   "typical_bp": 344.0
   },
   {
    "beta": 1.015,
    "fit": true,
-   "nights": 29,
-   "perp": "DDOGUSDT",
-   "r2": 0.989,
-   "spot": "RDDOGUSDT",
-   "ticker": "DDOG",
-   "typical_bp": 258.3
+   "nights": 28,
+   "perp": "BMNRUSDT",
+   "r2": 0.999,
+   "spot": "RBMNRUSDT",
+   "ticker": "BMNR",
+   "typical_bp": 358.2
   },
   {
-   "beta": 1.083,
+   "beta": 1.008,
    "fit": true,
-   "nights": 29,
-   "perp": "DEUSDT",
-   "r2": 0.899,
-   "spot": "RDEUSDT",
-   "ticker": "DE",
-   "typical_bp": 94.8
+   "nights": 28,
+   "perp": "BNCUSDT",
+   "r2": 0.977,
+   "spot": "RBNCUSDT",
+   "ticker": "BNC",
+   "typical_bp": 348.3
   },
   {
-   "beta": 1.007,
+   "beta": 1.101,
    "fit": true,
-   "nights": 29,
-   "perp": "DELLUSDT",
-   "r2": 0.998,
-   "spot": "RDELLUSDT",
-   "ticker": "DELL",
-   "typical_bp": 479.8
+   "nights": 28,
+   "perp": "BOTUSDT",
+   "r2": 0.946,
+   "spot": "RBOTUSDT",
+   "ticker": "BOT",
+   "typical_bp": 288.9
+  },
+  {
+   "beta": 0.983,
+   "fit": true,
+   "nights": 28,
+   "perp": "BOTZUSDT",
+   "r2": 0.971,
+   "spot": "RBOTZUSDT",
+   "ticker": "BOTZ",
+   "typical_bp": 99.2
+  },
+  {
+   "beta": 0.913,
+   "fit": true,
+   "nights": 28,
+   "perp": "BRKBUSDT",
+   "r2": 0.931,
+   "spot": "RBRKBUSDT",
+   "ticker": "BRKB",
+   "typical_bp": 60.7
+  },
+  {
+   "beta": 1.081,
+   "fit": true,
+   "nights": 28,
+   "perp": "BSPUSDT",
+   "r2": 0.971,
+   "spot": "RBSPUSDT",
+   "ticker": "BSP",
+   "typical_bp": 138.1
+  },
+  {
+   "beta": 1.193,
+   "fit": true,
+   "nights": 28,
+   "perp": "BUDUSDT",
+   "r2": 0.9,
+   "spot": "RBUDUSDT",
+   "ticker": "BUD",
+   "typical_bp": 91.5
   },
   {
    "beta": 1.018,
    "fit": true,
-   "nights": 29,
-   "perp": "DFENUSDT",
-   "r2": 0.941,
-   "spot": "RDFENUSDT",
-   "ticker": "DFEN",
-   "typical_bp": 242.9
+   "nights": 28,
+   "perp": "BXUSDT",
+   "r2": 0.977,
+   "spot": "RBXUSDT",
+   "ticker": "BX",
+   "typical_bp": 88.7
   },
   {
-   "beta": 1.017,
+   "beta": 0.037,
    "fit": true,
-   "nights": 13,
-   "perp": "DISUSDT",
-   "r2": 0.933,
-   "spot": "RDISUSDT",
-   "ticker": "DIS",
-   "typical_bp": 36.8
+   "nights": 28,
+   "perp": "BYDUSDT",
+   "r2": 0.008,
+   "spot": "RBYDUSDT",
+   "ticker": "BYD",
+   "typical_bp": 72.5
   },
   {
-   "beta": 0.968,
+   "beta": 1.015,
    "fit": true,
-   "nights": 29,
-   "perp": "DISKUSDT",
-   "r2": 0.97,
-   "spot": "RDISKUSDT",
-   "ticker": "DISK",
-   "typical_bp": 420.1
+   "nights": 28,
+   "perp": "CATUSDT",
+   "r2": 0.992,
+   "spot": "RCATUSDT",
+   "ticker": "CAT",
+   "typical_bp": 163.8
   },
   {
-   "beta": 1.037,
+   "beta": 1.0,
    "fit": true,
-   "nights": 29,
-   "perp": "DJTUSDT",
-   "r2": 0.995,
-   "spot": "RDJTUSDT",
-   "ticker": "DJT",
-   "typical_bp": 381.0
+   "nights": 28,
+   "perp": "CBRSUSDT",
+   "r2": 0.999,
+   "spot": "RCBRSUSDT",
+   "ticker": "CBRS",
+   "typical_bp": 353.0
   },
   {
-   "beta": 1.018,
+   "beta": 0.946,
    "fit": true,
-   "nights": 29,
-   "perp": "DKNGUSDT",
-   "r2": 0.95,
-   "spot": "RDKNGUSDT",
-   "ticker": "DKNG",
-   "typical_bp": 111.5
+   "nights": 28,
+   "perp": "CCLUSDT",
+   "r2": 0.939,
+   "spot": "RCCLUSDT",
+   "ticker": "CCL",
+   "typical_bp": 90.0
+  },
+  {
+   "beta": 0.98,
+   "fit": true,
+   "nights": 28,
+   "perp": "CEGUSDT",
+   "r2": 0.977,
+   "spot": "RCEGUSDT",
+   "ticker": "CEG",
+   "typical_bp": 132.4
+  },
+  {
+   "beta": 0.976,
+   "fit": true,
+   "nights": 28,
+   "perp": "CGNXUSDT",
+   "r2": 0.947,
+   "spot": "RCGNXUSDT",
+   "ticker": "CGNX",
+   "typical_bp": 153.0
+  },
+  {
+   "beta": 0.99,
+   "fit": true,
+   "nights": 28,
+   "perp": "CIENUSDT",
+   "r2": 0.994,
+   "spot": "RCIENUSDT",
+   "ticker": "CIEN",
+   "typical_bp": 446.5
+  },
+  {
+   "beta": 1.022,
+   "fit": true,
+   "nights": 28,
+   "perp": "CLSKUSDT",
+   "r2": 0.981,
+   "spot": "RCLSKUSDT",
+   "ticker": "CLSK",
+   "typical_bp": 331.5
+  },
+  {
+   "beta": 1.087,
+   "fit": true,
+   "nights": 28,
+   "perp": "CMCSAUSDT",
+   "r2": 0.925,
+   "spot": "RCMCSAUSDT",
+   "ticker": "CMCSA",
+   "typical_bp": 109.9
+  },
+  {
+   "beta": 0.995,
+   "fit": true,
+   "nights": 28,
+   "perp": "COHRUSDT",
+   "r2": 1.0,
+   "spot": "RCOHRUSDT",
+   "ticker": "COHR",
+   "typical_bp": 560.3
   },
   {
    "beta": 1.001,
    "fit": true,
-   "nights": 29,
-   "perp": "DRAMUSDT",
-   "r2": 0.999,
-   "spot": "RDRAMUSDT",
-   "ticker": "DRAM",
-   "typical_bp": 391.4
+   "nights": 28,
+   "perp": "COINUSDT",
+   "r2": 0.998,
+   "spot": "RCOINUSDT",
+   "ticker": "COIN",
+   "typical_bp": 232.7
   },
   {
-   "beta": 0.984,
+   "beta": 0.997,
    "fit": true,
-   "nights": 29,
-   "perp": "DXYZUSDT",
-   "r2": 0.9,
-   "spot": "RDXYZUSDT",
-   "ticker": "DXYZ",
-   "typical_bp": 124.9
+   "nights": 28,
+   "perp": "CONLUSDT",
+   "r2": 0.997,
+   "spot": "RCONLUSDT",
+   "ticker": "CONL",
+   "typical_bp": 500.1
+  },
+  {
+   "beta": 1.052,
+   "fit": true,
+   "nights": 28,
+   "perp": "COPUSDT",
+   "r2": 0.955,
+   "spot": "RCOPUSDT",
+   "ticker": "COP",
+   "typical_bp": 116.5
   },
   {
    "beta": 1.009,
    "fit": true,
-   "nights": 29,
-   "perp": "EBAYUSDT",
-   "r2": 0.942,
-   "spot": "REBAYUSDT",
-   "ticker": "EBAY",
-   "typical_bp": 103.5
+   "nights": 28,
+   "perp": "CORZUSDT",
+   "r2": 0.951,
+   "spot": "RCORZUSDT",
+   "ticker": "CORZ",
+   "typical_bp": 393.0
   },
   {
-   "beta": 0.915,
+   "beta": 0.923,
    "fit": true,
-   "nights": 29,
-   "perp": "ECHOUSDT",
-   "r2": 0.932,
-   "spot": "RECHOUSDT",
-   "ticker": "ECHO",
-   "typical_bp": 156.8
-  },
-  {
-   "beta": 0.963,
-   "fit": true,
-   "nights": 29,
-   "perp": "ETNUSDT",
-   "r2": 0.956,
-   "spot": "RETNUSDT",
-   "ticker": "ETN",
-   "typical_bp": 151.6
-  },
-  {
-   "beta": 1.104,
-   "fit": true,
-   "nights": 29,
-   "perp": "EUVUSDT",
-   "r2": 0.933,
-   "spot": "REUVUSDT",
-   "ticker": "EUV",
-   "typical_bp": 285.1
-  },
-  {
-   "beta": 0.956,
-   "fit": true,
-   "nights": 29,
-   "perp": "EVEXUSDT",
-   "r2": 0.717,
-   "spot": "REVEXUSDT",
-   "ticker": "EVEX",
-   "typical_bp": 255.0
-  },
-  {
-   "beta": 1.132,
-   "fit": true,
-   "nights": 29,
-   "perp": "EWHUSDT",
-   "r2": 0.926,
-   "spot": "REWHUSDT",
-   "ticker": "EWH",
-   "typical_bp": 61.9
-  },
-  {
-   "beta": 0.991,
-   "fit": true,
-   "nights": 29,
-   "perp": "EWJUSDT",
+   "nights": 28,
+   "perp": "COSTUSDT",
    "r2": 0.965,
-   "spot": "REWJUSDT",
-   "ticker": "EWJ",
-   "typical_bp": 63.8
+   "spot": "RCOSTUSDT",
+   "ticker": "COST",
+   "typical_bp": 53.7
   },
   {
-   "beta": 1.042,
+   "beta": 0.892,
    "fit": true,
-   "nights": 29,
-   "perp": "EWTUSDT",
-   "r2": 0.996,
-   "spot": "REWTUSDT",
-   "ticker": "EWT",
-   "typical_bp": 291.1
+   "nights": 28,
+   "perp": "CPNGUSDT",
+   "r2": 0.924,
+   "spot": "RCPNGUSDT",
+   "ticker": "CPNG",
+   "typical_bp": 145.3
   },
   {
-   "beta": 0.999,
+   "beta": 1.009,
    "fit": true,
-   "nights": 29,
-   "perp": "EWYUSDT",
+   "nights": 28,
+   "perp": "CRCLUSDT",
    "r2": 0.999,
-   "spot": "REWYUSDT",
-   "ticker": "EWY",
-   "typical_bp": 257.8
+   "spot": "RCRCLUSDT",
+   "ticker": "CRCL",
+   "typical_bp": 279.6
   },
   {
-   "beta": 0.975,
+   "beta": 0.996,
    "fit": true,
-   "nights": 29,
-   "perp": "EWZUSDT",
-   "r2": 0.994,
-   "spot": "REWZUSDT",
-   "ticker": "EWZ",
-   "typical_bp": 121.9
+   "nights": 28,
+   "perp": "CRDOUSDT",
+   "r2": 0.997,
+   "spot": "RCRDOUSDT",
+   "ticker": "CRDO",
+   "typical_bp": 548.9
+  },
+  {
+   "beta": 1.025,
+   "fit": true,
+   "nights": 28,
+   "perp": "CRMUSDT",
+   "r2": 0.982,
+   "spot": "RCRMUSDT",
+   "ticker": "CRM",
+   "typical_bp": 98.4
+  },
+  {
+   "beta": 0.981,
+   "fit": true,
+   "nights": 28,
+   "perp": "CRWDUSDT",
+   "r2": 0.991,
+   "spot": "RCRWDUSDT",
+   "ticker": "CRWD",
+   "typical_bp": 202.1
   },
   {
    "beta": 1.003,
    "fit": true,
    "nights": 28,
-   "perp": "FISVUSDT",
-   "r2": 0.966,
-   "spot": "RFISVUSDT",
-   "ticker": "FISV",
-   "typical_bp": 99.8
+   "perp": "CRWVUSDT",
+   "r2": 1.0,
+   "spot": "RCRWVUSDT",
+   "ticker": "CRWV",
+   "typical_bp": 570.8
   },
   {
-   "beta": 0.991,
+   "beta": 1.007,
    "fit": true,
-   "nights": 29,
-   "perp": "FLEXUSDT",
-   "r2": 0.985,
-   "spot": "RFLEXUSDT",
-   "ticker": "FLEX",
-   "typical_bp": 346.1
+   "nights": 28,
+   "perp": "CSCOUSDT",
+   "r2": 0.983,
+   "spot": "RCSCOUSDT",
+   "ticker": "CSCO",
+   "typical_bp": 127.5
   },
   {
-   "beta": 1.001,
+   "beta": 1.014,
    "fit": true,
-   "nights": 29,
-   "perp": "FLNCUSDT",
-   "r2": 0.993,
-   "spot": "RFLNCUSDT",
-   "ticker": "FLNC",
-   "typical_bp": 390.3
+   "nights": 28,
+   "perp": "CSXUSDT",
+   "r2": 0.832,
+   "spot": "RCSXUSDT",
+   "ticker": "CSX",
+   "typical_bp": 49.3
   },
   {
-   "beta": 1.018,
+   "beta": 0.978,
    "fit": true,
-   "nights": 29,
-   "perp": "FLYUSDT",
-   "r2": 0.958,
-   "spot": "RFLYUSDT",
-   "ticker": "FLY",
-   "typical_bp": 222.9
+   "nights": 28,
+   "perp": "CVNAUSDT",
+   "r2": 0.968,
+   "spot": "RCVNAUSDT",
+   "ticker": "CVNA",
+   "typical_bp": 189.7
   },
   {
-   "beta": 1.023,
+   "beta": -0.011,
    "fit": true,
-   "nights": 29,
-   "perp": "FOXAUSDT",
-   "r2": 0.959,
-   "spot": "RFOXAUSDT",
-   "ticker": "FOXA",
-   "typical_bp": 130.9
+   "nights": 28,
+   "perp": "CYPHUSDT",
+   "r2": 0.003,
+   "spot": "RCYPHUSDT",
+   "ticker": "CYPH",
+   "typical_bp": 567.8
   },
   {
-   "beta": 0.989,
+   "beta": 1.022,
    "fit": true,
-   "nights": 22,
-   "perp": "FRHCUSDT",
-   "r2": 0.976,
-   "spot": "RFRHCUSDT",
-   "ticker": "FRHC",
-   "typical_bp": 221.8
+   "nights": 28,
+   "perp": "DDOGUSDT",
+   "r2": 0.986,
+   "spot": "RDDOGUSDT",
+   "ticker": "DDOG",
+   "typical_bp": 242.0
   },
   {
-   "beta": 0.962,
+   "beta": 1.092,
    "fit": true,
-   "nights": 29,
-   "perp": "FTNTUSDT",
-   "r2": 0.977,
-   "spot": "RFTNTUSDT",
-   "ticker": "FTNT",
-   "typical_bp": 160.2
+   "nights": 28,
+   "perp": "DEUSDT",
+   "r2": 0.923,
+   "spot": "RDEUSDT",
+   "ticker": "DE",
+   "typical_bp": 106.8
+  },
+  {
+   "beta": 0.997,
+   "fit": true,
+   "nights": 28,
+   "perp": "DELLUSDT",
+   "r2": 1.0,
+   "spot": "RDELLUSDT",
+   "ticker": "DELL",
+   "typical_bp": 473.1
+  },
+  {
+   "beta": 1.013,
+   "fit": true,
+   "nights": 28,
+   "perp": "DFENUSDT",
+   "r2": 0.933,
+   "spot": "RDFENUSDT",
+   "ticker": "DFEN",
+   "typical_bp": 240.3
+  },
+  {
+   "beta": 0.928,
+   "fit": true,
+   "nights": 13,
+   "perp": "DISUSDT",
+   "r2": 0.893,
+   "spot": "RDISUSDT",
+   "ticker": "DIS",
+   "typical_bp": 36.8
+  },
+  {
+   "beta": 0.973,
+   "fit": true,
+   "nights": 28,
+   "perp": "DISKUSDT",
+   "r2": 0.975,
+   "spot": "RDISKUSDT",
+   "ticker": "DISK",
+   "typical_bp": 421.6
+  },
+  {
+   "beta": 1.054,
+   "fit": true,
+   "nights": 28,
+   "perp": "DJTUSDT",
+   "r2": 0.995,
+   "spot": "RDJTUSDT",
+   "ticker": "DJT",
+   "typical_bp": 359.0
+  },
+  {
+   "beta": 1.026,
+   "fit": true,
+   "nights": 28,
+   "perp": "DKNGUSDT",
+   "r2": 0.934,
+   "spot": "RDKNGUSDT",
+   "ticker": "DKNG",
+   "typical_bp": 115.9
+  },
+  {
+   "beta": 1.0,
+   "fit": true,
+   "nights": 28,
+   "perp": "DRAMUSDT",
+   "r2": 1.0,
+   "spot": "RDRAMUSDT",
+   "ticker": "DRAM",
+   "typical_bp": 396.9
+  },
+  {
+   "beta": 1.002,
+   "fit": true,
+   "nights": 28,
+   "perp": "DXYZUSDT",
+   "r2": 0.908,
+   "spot": "RDXYZUSDT",
+   "ticker": "DXYZ",
+   "typical_bp": 134.5
   },
   {
    "beta": 0.999,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
+   "perp": "EBAYUSDT",
+   "r2": 0.924,
+   "spot": "REBAYUSDT",
+   "ticker": "EBAY",
+   "typical_bp": 102.4
+  },
+  {
+   "beta": 0.913,
+   "fit": true,
+   "nights": 28,
+   "perp": "ECHOUSDT",
+   "r2": 0.931,
+   "spot": "RECHOUSDT",
+   "ticker": "ECHO",
+   "typical_bp": 160.0
+  },
+  {
+   "beta": 0.954,
+   "fit": true,
+   "nights": 28,
+   "perp": "ETNUSDT",
+   "r2": 0.951,
+   "spot": "RETNUSDT",
+   "ticker": "ETN",
+   "typical_bp": 150.2
+  },
+  {
+   "beta": 1.115,
+   "fit": true,
+   "nights": 28,
+   "perp": "EUVUSDT",
+   "r2": 0.939,
+   "spot": "REUVUSDT",
+   "ticker": "EUV",
+   "typical_bp": 288.1
+  },
+  {
+   "beta": 1.124,
+   "fit": true,
+   "nights": 28,
+   "perp": "EVEXUSDT",
+   "r2": 0.773,
+   "spot": "REVEXUSDT",
+   "ticker": "EVEX",
+   "typical_bp": 235.8
+  },
+  {
+   "beta": 1.15,
+   "fit": true,
+   "nights": 28,
+   "perp": "EWHUSDT",
+   "r2": 0.909,
+   "spot": "REWHUSDT",
+   "ticker": "EWH",
+   "typical_bp": 58.6
+  },
+  {
+   "beta": 0.997,
+   "fit": true,
+   "nights": 28,
+   "perp": "EWJUSDT",
+   "r2": 0.973,
+   "spot": "REWJUSDT",
+   "ticker": "EWJ",
+   "typical_bp": 66.0
+  },
+  {
+   "beta": 1.042,
+   "fit": true,
+   "nights": 28,
+   "perp": "EWTUSDT",
+   "r2": 0.996,
+   "spot": "REWTUSDT",
+   "ticker": "EWT",
+   "typical_bp": 306.6
+  },
+  {
+   "beta": 1.001,
+   "fit": true,
+   "nights": 28,
+   "perp": "EWYUSDT",
+   "r2": 0.999,
+   "spot": "REWYUSDT",
+   "ticker": "EWY",
+   "typical_bp": 262.8
+  },
+  {
+   "beta": 0.974,
+   "fit": true,
+   "nights": 28,
+   "perp": "EWZUSDT",
+   "r2": 0.994,
+   "spot": "REWZUSDT",
+   "ticker": "EWZ",
+   "typical_bp": 121.6
+  },
+  {
+   "beta": 1.016,
+   "fit": true,
+   "nights": 28,
+   "perp": "FISVUSDT",
+   "r2": 0.957,
+   "spot": "RFISVUSDT",
+   "ticker": "FISV",
+   "typical_bp": 118.1
+  },
+  {
+   "beta": 0.986,
+   "fit": true,
+   "nights": 28,
+   "perp": "FLEXUSDT",
+   "r2": 0.982,
+   "spot": "RFLEXUSDT",
+   "ticker": "FLEX",
+   "typical_bp": 325.4
+  },
+  {
+   "beta": 1.007,
+   "fit": true,
+   "nights": 28,
+   "perp": "FLNCUSDT",
+   "r2": 0.991,
+   "spot": "RFLNCUSDT",
+   "ticker": "FLNC",
+   "typical_bp": 376.6
+  },
+  {
+   "beta": 1.014,
+   "fit": true,
+   "nights": 28,
+   "perp": "FLYUSDT",
+   "r2": 0.956,
+   "spot": "RFLYUSDT",
+   "ticker": "FLY",
+   "typical_bp": 234.0
+  },
+  {
+   "beta": 1.01,
+   "fit": true,
+   "nights": 28,
+   "perp": "FOXAUSDT",
+   "r2": 0.967,
+   "spot": "RFOXAUSDT",
+   "ticker": "FOXA",
+   "typical_bp": 135.1
+  },
+  {
+   "beta": 0.988,
+   "fit": true,
+   "nights": 22,
+   "perp": "FRHCUSDT",
+   "r2": 0.981,
+   "spot": "RFRHCUSDT",
+   "ticker": "FRHC",
+   "typical_bp": 224.1
+  },
+  {
+   "beta": 0.963,
+   "fit": true,
+   "nights": 28,
+   "perp": "FTNTUSDT",
+   "r2": 0.978,
+   "spot": "RFTNTUSDT",
+   "ticker": "FTNT",
+   "typical_bp": 162.8
+  },
+  {
+   "beta": 0.997,
+   "fit": true,
+   "nights": 28,
    "perp": "FUTUUSDT",
-   "r2": 0.965,
+   "r2": 0.962,
    "spot": "RFUTUUSDT",
    "ticker": "FUTU",
-   "typical_bp": 206.9
+   "typical_bp": 211.2
   },
   {
-   "beta": 1.056,
+   "beta": 1.051,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "FWDIUSDT",
-   "r2": 0.98,
+   "r2": 0.981,
    "spot": "RFWDIUSDT",
    "ticker": "FWDI",
-   "typical_bp": 445.2
+   "typical_bp": 451.5
   },
   {
-   "beta": 0.976,
+   "beta": 0.998,
    "fit": true,
    "nights": 12,
    "perp": "FXIUSDT",
-   "r2": 0.943,
+   "r2": 0.935,
    "spot": "RFXIUSDT",
    "ticker": "FXI",
    "typical_bp": 37.9
   },
   {
-   "beta": 0.997,
+   "beta": 0.993,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "GDXUSDT",
-   "r2": 0.997,
+   "r2": 0.998,
    "spot": "RGDXUSDT",
    "ticker": "GDX",
-   "typical_bp": 132.5
+   "typical_bp": 122.4
   },
   {
-   "beta": 0.987,
+   "beta": 0.994,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "GEUSDT",
-   "r2": 0.953,
+   "r2": 0.956,
    "spot": "RGEUSDT",
    "ticker": "GE",
-   "typical_bp": 131.0
+   "typical_bp": 137.2
   },
   {
-   "beta": 1.027,
+   "beta": 1.015,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "GEVUSDT",
-   "r2": 0.992,
+   "r2": 0.991,
    "spot": "RGEVUSDT",
    "ticker": "GEV",
-   "typical_bp": 290.8
+   "typical_bp": 273.3
   },
   {
-   "beta": 1.0,
+   "beta": 0.979,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "GFSUSDT",
-   "r2": 0.95,
+   "r2": 0.957,
    "spot": "RGFSUSDT",
    "ticker": "GFS",
-   "typical_bp": 254.7
-  },
-  {
-   "beta": 1.024,
-   "fit": true,
-   "nights": 29,
-   "perp": "GGLLUSDT",
-   "r2": 0.99,
-   "spot": "RGGLLUSDT",
-   "ticker": "GGLL",
-   "typical_bp": 257.1
-  },
-  {
-   "beta": 0.991,
-   "fit": true,
-   "nights": 29,
-   "perp": "GILDUSDT",
-   "r2": 0.914,
-   "spot": "RGILDUSDT",
-   "ticker": "GILD",
-   "typical_bp": 85.1
-  },
-  {
-   "beta": 1.006,
-   "fit": true,
-   "nights": 29,
-   "perp": "GLWUSDT",
-   "r2": 0.997,
-   "spot": "RGLWUSDT",
-   "ticker": "GLW",
-   "typical_bp": 305.8
-  },
-  {
-   "beta": 1.019,
-   "fit": true,
-   "nights": 29,
-   "perp": "GMEUSDT",
-   "r2": 0.989,
-   "spot": "RGMEUSDT",
-   "ticker": "GME",
-   "typical_bp": 84.3
-  },
-  {
-   "beta": 0.969,
-   "fit": true,
-   "nights": 29,
-   "perp": "GNRCUSDT",
-   "r2": 0.855,
-   "spot": "RGNRCUSDT",
-   "ticker": "GNRC",
-   "typical_bp": 215.6
-  },
-  {
-   "beta": 0.996,
-   "fit": true,
-   "nights": 29,
-   "perp": "GOOGLUSDT",
-   "r2": 0.999,
-   "spot": "RGOOGLUSDT",
-   "ticker": "GOOGL",
-   "typical_bp": 124.1
-  },
-  {
-   "fit": null,
-   "nights": 0,
-   "perp": "GPROUSDT",
-   "spot": "RGPROUSDT",
-   "ticker": "GPRO",
-   "why": "BitgetError"
-  },
-  {
-   "beta": 0.988,
-   "fit": true,
-   "nights": 29,
-   "perp": "GSUSDT",
-   "r2": 0.904,
-   "spot": "RGSUSDT",
-   "ticker": "GS",
-   "typical_bp": 106.5
-  },
-  {
-   "beta": 1.02,
-   "fit": true,
-   "nights": 29,
-   "perp": "GTLBUSDT",
-   "r2": 0.975,
-   "spot": "RGTLBUSDT",
-   "ticker": "GTLB",
-   "typical_bp": 173.3
-  },
-  {
-   "beta": 0.914,
-   "fit": true,
-   "nights": 29,
-   "perp": "HDUSDT",
-   "r2": 0.931,
-   "spot": "RHDUSDT",
-   "ticker": "HD",
-   "typical_bp": 70.0
-  },
-  {
-   "beta": 0.855,
-   "fit": true,
-   "nights": 29,
-   "perp": "HLTUSDT",
-   "r2": 0.757,
-   "spot": "RHLTUSDT",
-   "ticker": "HLT",
-   "typical_bp": 42.9
-  },
-  {
-   "beta": 1.007,
-   "fit": true,
-   "nights": 29,
-   "perp": "HOODUSDT",
-   "r2": 0.997,
-   "spot": "RHOODUSDT",
-   "ticker": "HOOD",
-   "typical_bp": 199.5
-  },
-  {
-   "beta": 0.978,
-   "fit": true,
-   "nights": 29,
-   "perp": "HPEUSDT",
-   "r2": 0.983,
-   "spot": "RHPEUSDT",
-   "ticker": "HPE",
-   "typical_bp": 336.6
-  },
-  {
-   "beta": 1.018,
-   "fit": true,
-   "nights": 29,
-   "perp": "HUTUSDT",
-   "r2": 0.985,
-   "spot": "RHUTUSDT",
-   "ticker": "HUT",
-   "typical_bp": 482.9
-  },
-  {
-   "beta": 1.151,
-   "fit": true,
-   "nights": 29,
-   "perp": "IBBUSDT",
-   "r2": 0.932,
-   "spot": "RIBBUSDT",
-   "ticker": "IBB",
-   "typical_bp": 80.8
-  },
-  {
-   "beta": 1.022,
-   "fit": true,
-   "nights": 29,
-   "perp": "IBITUSDT",
-   "r2": 0.996,
-   "spot": "RIBITUSDT",
-   "ticker": "IBIT",
-   "typical_bp": 194.5
-  },
-  {
-   "fit": null,
-   "nights": 0,
-   "perp": "IBKRUSDT",
-   "spot": "RIBKRUSDT",
-   "ticker": "IBKR",
-   "why": "BitgetError"
-  },
-  {
-   "beta": 0.973,
-   "fit": true,
-   "nights": 29,
-   "perp": "IBMUSDT",
-   "r2": 0.978,
-   "spot": "RIBMUSDT",
-   "ticker": "IBM",
-   "typical_bp": 94.2
-  },
-  {
-   "beta": 1.094,
-   "fit": true,
-   "nights": 29,
-   "perp": "INDAUSDT",
-   "r2": 0.905,
-   "spot": "RINDAUSDT",
-   "ticker": "INDA",
-   "typical_bp": 60.2
-  },
-  {
-   "beta": 1.009,
-   "fit": true,
-   "nights": 29,
-   "perp": "INFQUSDT",
-   "r2": 0.989,
-   "spot": "RINFQUSDT",
-   "ticker": "INFQ",
-   "typical_bp": 270.1
-  },
-  {
-   "beta": 1.011,
-   "fit": true,
-   "nights": 29,
-   "perp": "INTCUSDT",
-   "r2": 0.995,
-   "spot": "RINTCUSDT",
-   "ticker": "INTC",
-   "typical_bp": 258.8
-  },
-  {
-   "beta": 1.004,
-   "fit": true,
-   "nights": 29,
-   "perp": "INTWUSDT",
-   "r2": 0.995,
-   "spot": "RINTWUSDT",
-   "ticker": "INTW",
-   "typical_bp": 499.7
-  },
-  {
-   "beta": 1.005,
-   "fit": true,
-   "nights": 29,
-   "perp": "IONQUSDT",
-   "r2": 0.997,
-   "spot": "RIONQUSDT",
-   "ticker": "IONQ",
-   "typical_bp": 362.6
-  },
-  {
-   "beta": 1.006,
-   "fit": true,
-   "nights": 29,
-   "perp": "IRENUSDT",
-   "r2": 0.998,
-   "spot": "RIRENUSDT",
-   "ticker": "IREN",
-   "typical_bp": 543.4
-  },
-  {
-   "beta": 1.024,
-   "fit": true,
-   "nights": 29,
-   "perp": "ISRGUSDT",
-   "r2": 0.936,
-   "spot": "RISRGUSDT",
-   "ticker": "ISRG",
-   "typical_bp": 110.3
-  },
-  {
-   "beta": 0.965,
-   "fit": true,
-   "nights": 29,
-   "perp": "IWMUSDT",
-   "r2": 0.973,
-   "spot": "RIWMUSDT",
-   "ticker": "IWM",
-   "typical_bp": 64.1
-  },
-  {
-   "beta": 0.991,
-   "fit": true,
-   "nights": 29,
-   "perp": "JDUSDT",
-   "r2": 0.989,
-   "spot": "RJDUSDT",
-   "ticker": "JD",
-   "typical_bp": 160.5
-  },
-  {
-   "beta": 0.981,
-   "fit": true,
-   "nights": 29,
-   "perp": "JEPQUSDT",
-   "r2": 0.97,
-   "spot": "RJEPQUSDT",
-   "ticker": "JEPQ",
-   "typical_bp": 76.2
-  },
-  {
-   "beta": 1.019,
-   "fit": true,
-   "nights": 29,
-   "perp": "JMKEUSDT",
-   "r2": 0.707,
-   "spot": "RJMKEUSDT",
-   "ticker": "JMKE",
-   "typical_bp": 145.0
-  },
-  {
-   "beta": 1.001,
-   "fit": true,
-   "nights": 29,
-   "perp": "JOBYUSDT",
-   "r2": 0.914,
-   "spot": "RJOBYUSDT",
-   "ticker": "JOBY",
-   "typical_bp": 281.2
-  },
-  {
-   "beta": 0.957,
-   "fit": true,
-   "nights": 29,
-   "perp": "JPMUSDT",
-   "r2": 0.944,
-   "spot": "RJPMUSDT",
-   "ticker": "JPM",
-   "typical_bp": 49.1
-  },
-  {
-   "beta": 1.04,
-   "fit": true,
-   "nights": 29,
-   "perp": "KLACUSDT",
-   "r2": 0.985,
-   "spot": "RKLACUSDT",
-   "ticker": "KLAC",
-   "typical_bp": 272.4
-  },
-  {
-   "beta": 0.98,
-   "fit": true,
-   "nights": 29,
-   "perp": "KOUSDT",
-   "r2": 0.981,
-   "spot": "RKOUSDT",
-   "ticker": "KO",
-   "typical_bp": 72.0
-  },
-  {
-   "beta": 1.054,
-   "fit": true,
-   "nights": 29,
-   "perp": "KODUSDT",
-   "r2": 0.905,
-   "spot": "RKODUSDT",
-   "ticker": "KOD",
-   "typical_bp": 172.5
-  },
-  {
-   "beta": 0.971,
-   "fit": true,
-   "nights": 29,
-   "perp": "KOPNUSDT",
-   "r2": 0.958,
-   "spot": "RKOPNUSDT",
-   "ticker": "KOPN",
-   "typical_bp": 262.7
-  },
-  {
-   "beta": 1.002,
-   "fit": true,
-   "nights": 29,
-   "perp": "KORUUSDT",
-   "r2": 0.999,
-   "spot": "RKORUUSDT",
-   "ticker": "KORU",
-   "typical_bp": 801.9
+   "typical_bp": 240.2
   },
   {
    "beta": 1.032,
    "fit": true,
-   "nights": 29,
-   "perp": "KSTRUSDT",
-   "r2": 0.987,
-   "spot": "RKSTRUSDT",
-   "ticker": "KSTR",
-   "typical_bp": 225.7
-  },
-  {
-   "beta": 1.005,
-   "fit": true,
-   "nights": 29,
-   "perp": "KTOSUSDT",
-   "r2": 0.965,
-   "spot": "RKTOSUSDT",
-   "ticker": "KTOS",
-   "typical_bp": 151.9
-  },
-  {
-   "beta": 1.076,
-   "fit": true,
-   "nights": 29,
-   "perp": "KWEBUSDT",
-   "r2": 0.969,
-   "spot": "RKWEBUSDT",
-   "ticker": "KWEB",
-   "typical_bp": 104.2
-  },
-  {
-   "beta": 1.069,
-   "fit": true,
-   "nights": 29,
-   "perp": "LENUSDT",
-   "r2": 0.957,
-   "spot": "RLENUSDT",
-   "ticker": "LEN",
-   "typical_bp": 135.6
-  },
-  {
-   "beta": 0.901,
-   "fit": true,
-   "nights": 29,
-   "perp": "LINUSDT",
-   "r2": 0.788,
-   "spot": "RLINUSDT",
-   "ticker": "LIN",
-   "typical_bp": 56.4
-  },
-  {
-   "beta": 1.005,
-   "fit": true,
-   "nights": 29,
-   "perp": "LITEUSDT",
-   "r2": 0.998,
-   "spot": "RLITEUSDT",
-   "ticker": "LITE",
-   "typical_bp": 527.8
-  },
-  {
-   "beta": 0.983,
-   "fit": true,
-   "nights": 29,
-   "perp": "LLYUSDT",
-   "r2": 0.977,
-   "spot": "RLLYUSDT",
-   "ticker": "LLY",
-   "typical_bp": 82.9
-  },
-  {
-   "beta": 1.082,
-   "fit": true,
-   "nights": 29,
-   "perp": "LMTUSDT",
-   "r2": 0.921,
-   "spot": "RLMTUSDT",
-   "ticker": "LMT",
-   "typical_bp": 66.4
-  },
-  {
-   "beta": 1.187,
-   "fit": true,
-   "nights": 29,
-   "perp": "LNGUSDT",
-   "r2": 0.901,
-   "spot": "RLNGUSDT",
-   "ticker": "LNG",
-   "typical_bp": 102.6
-  },
-  {
-   "beta": 1.008,
-   "fit": true,
-   "nights": 29,
-   "perp": "LRCXUSDT",
-   "r2": 0.996,
-   "spot": "RLRCXUSDT",
-   "ticker": "LRCX",
-   "typical_bp": 295.3
-  },
-  {
-   "beta": 1.118,
-   "fit": true,
-   "nights": 29,
-   "perp": "LWLGUSDT",
-   "r2": 0.939,
-   "spot": "RLWLGUSDT",
-   "ticker": "LWLG",
-   "typical_bp": 449.1
-  },
-  {
-   "beta": 0.973,
-   "fit": true,
-   "nights": 29,
-   "perp": "LYTEUSDT",
-   "r2": 0.986,
-   "spot": "RLYTEUSDT",
-   "ticker": "LYTE",
-   "typical_bp": 398.2
-  },
-  {
-   "beta": 1.058,
-   "fit": true,
-   "nights": 29,
-   "perp": "MARUSDT",
-   "r2": 0.788,
-   "spot": "RMARUSDT",
-   "ticker": "MAR",
-   "typical_bp": 47.0
-  },
-  {
-   "beta": 1.029,
-   "fit": true,
-   "nights": 29,
-   "perp": "MARAUSDT",
-   "r2": 0.992,
-   "spot": "RMARAUSDT",
-   "ticker": "MARA",
-   "typical_bp": 405.4
-  },
-  {
-   "beta": 0.931,
-   "fit": true,
-   "nights": 29,
-   "perp": "MCDUSDT",
-   "r2": 0.987,
-   "spot": "RMCDUSDT",
-   "ticker": "MCD",
-   "typical_bp": 84.5
-  },
-  {
-   "beta": 1.04,
-   "fit": true,
-   "nights": 29,
-   "perp": "MDBUSDT",
-   "r2": 0.978,
-   "spot": "RMDBUSDT",
-   "ticker": "MDB",
-   "typical_bp": 181.6
-  },
-  {
-   "beta": 0.986,
-   "fit": true,
-   "nights": 29,
-   "perp": "MELIUSDT",
-   "r2": 0.983,
-   "spot": "RMELIUSDT",
-   "ticker": "MELI",
-   "typical_bp": 93.1
-  },
-  {
-   "beta": 1.013,
-   "fit": true,
-   "nights": 29,
-   "perp": "METAUSDT",
-   "r2": 0.999,
-   "spot": "RMETAUSDT",
-   "ticker": "META",
-   "typical_bp": 151.8
-  },
-  {
-   "beta": 1.014,
-   "fit": true,
-   "nights": 29,
-   "perp": "METUUSDT",
-   "r2": 0.994,
-   "spot": "RMETUUSDT",
-   "ticker": "METU",
-   "typical_bp": 282.3
-  },
-  {
-   "beta": 0.909,
-   "fit": true,
-   "nights": 29,
-   "perp": "MOUSDT",
-   "r2": 0.85,
-   "spot": "RMOUSDT",
-   "ticker": "MO",
-   "typical_bp": 68.8
-  },
-  {
-   "beta": 0.999,
-   "fit": true,
-   "nights": 29,
-   "perp": "MPUSDT",
-   "r2": 0.986,
-   "spot": "RMPUSDT",
-   "ticker": "MP",
-   "typical_bp": 225.0
-  },
-  {
-   "beta": 0.915,
-   "fit": true,
-   "nights": 29,
-   "perp": "MRKUSDT",
-   "r2": 0.887,
-   "spot": "RMRKUSDT",
-   "ticker": "MRK",
-   "typical_bp": 90.8
-  },
-  {
-   "beta": 0.997,
-   "fit": true,
-   "nights": 29,
-   "perp": "MRNAUSDT",
-   "r2": 0.997,
-   "spot": "RMRNAUSDT",
-   "ticker": "MRNA",
-   "typical_bp": 260.7
-  },
-  {
-   "beta": 1.005,
-   "fit": true,
-   "nights": 29,
-   "perp": "MRVLUSDT",
-   "r2": 0.998,
-   "spot": "RMRVLUSDT",
-   "ticker": "MRVL",
-   "typical_bp": 529.6
-  },
-  {
-   "beta": 1.005,
-   "fit": true,
-   "nights": 29,
-   "perp": "MSCIUSDT",
-   "r2": 0.93,
-   "spot": "RMSCIUSDT",
-   "ticker": "MSCI",
-   "typical_bp": 87.2
-  },
-  {
-   "beta": 0.997,
-   "fit": true,
-   "nights": 29,
-   "perp": "MSFTUSDT",
-   "r2": 0.999,
-   "spot": "RMSFTUSDT",
-   "ticker": "MSFT",
-   "typical_bp": 93.3
-  },
-  {
-   "beta": 1.023,
-   "fit": true,
-   "nights": 29,
-   "perp": "MSFUUSDT",
+   "nights": 28,
+   "perp": "GGLLUSDT",
    "r2": 0.989,
-   "spot": "RMSFUUSDT",
-   "ticker": "MSFU",
-   "typical_bp": 225.2
-  },
-  {
-   "beta": 1.005,
-   "fit": true,
-   "nights": 29,
-   "perp": "MSTRUSDT",
-   "r2": 1.0,
-   "spot": "RMSTRUSDT",
-   "ticker": "MSTR",
-   "typical_bp": 333.2
-  },
-  {
-   "beta": 1.001,
-   "fit": true,
-   "nights": 29,
-   "perp": "MSTUUSDT",
-   "r2": 0.997,
-   "spot": "RMSTUUSDT",
-   "ticker": "MSTU",
-   "typical_bp": 642.1
-  },
-  {
-   "beta": 1.003,
-   "fit": true,
-   "nights": 29,
-   "perp": "MUUSDT",
-   "r2": 1.0,
-   "spot": "RMUUSDT",
-   "ticker": "MU",
-   "typical_bp": 458.8
-  },
-  {
-   "beta": 0.96,
-   "fit": true,
-   "nights": 29,
-   "perp": "MUFGUSDT",
-   "r2": 0.838,
-   "spot": "RMUFGUSDT",
-   "ticker": "MUFG",
-   "typical_bp": 103.8
-  },
-  {
-   "beta": 1.003,
-   "fit": true,
-   "nights": 29,
-   "perp": "MUUUSDT",
-   "r2": 0.999,
-   "spot": "RMUUUSDT",
-   "ticker": "MUU",
-   "typical_bp": 910.0
-  },
-  {
-   "beta": 0.998,
-   "fit": true,
-   "nights": 29,
-   "perp": "MVLLUSDT",
-   "r2": 0.997,
-   "spot": "RMVLLUSDT",
-   "ticker": "MVLL",
-   "typical_bp": 1015.5
-  },
-  {
-   "beta": 1.005,
-   "fit": true,
-   "nights": 29,
-   "perp": "NBISUSDT",
-   "r2": 0.998,
-   "spot": "RNBISUSDT",
-   "ticker": "NBIS",
-   "typical_bp": 611.0
-  },
-  {
-   "beta": 1.001,
-   "fit": true,
-   "nights": 29,
-   "perp": "NETUSDT",
-   "r2": 0.987,
-   "spot": "RNETUSDT",
-   "ticker": "NET",
-   "typical_bp": 226.6
-  },
-  {
-   "beta": 1.028,
-   "fit": true,
-   "nights": 29,
-   "perp": "NFLXUSDT",
-   "r2": 0.993,
-   "spot": "RNFLXUSDT",
-   "ticker": "NFLX",
-   "typical_bp": 107.3
-  },
-  {
-   "beta": 1.003,
-   "fit": true,
-   "nights": 29,
-   "perp": "NIOUSDT",
-   "r2": 0.98,
-   "spot": "RNIOUSDT",
-   "ticker": "NIO",
-   "typical_bp": 305.8
-  },
-  {
-   "beta": 0.994,
-   "fit": true,
-   "nights": 29,
-   "perp": "NKEUSDT",
-   "r2": 0.985,
-   "spot": "RNKEUSDT",
-   "ticker": "NKE",
-   "typical_bp": 98.5
-  },
-  {
-   "beta": 1.066,
-   "fit": true,
-   "nights": 29,
-   "perp": "NOCUSDT",
-   "r2": 0.868,
-   "spot": "RNOCUSDT",
-   "ticker": "NOC",
-   "typical_bp": 80.7
+   "spot": "RGGLLUSDT",
+   "ticker": "GGLL",
+   "typical_bp": 256.4
   },
   {
    "beta": 0.982,
    "fit": true,
-   "nights": 29,
-   "perp": "NOWUSDT",
-   "r2": 0.984,
-   "spot": "RNOWUSDT",
-   "ticker": "NOW",
-   "typical_bp": 159.9
+   "nights": 28,
+   "perp": "GILDUSDT",
+   "r2": 0.904,
+   "spot": "RGILDUSDT",
+   "ticker": "GILD",
+   "typical_bp": 91.3
+  },
+  {
+   "beta": 1.002,
+   "fit": true,
+   "nights": 28,
+   "perp": "GLWUSDT",
+   "r2": 0.998,
+   "spot": "RGLWUSDT",
+   "ticker": "GLW",
+   "typical_bp": 299.0
+  },
+  {
+   "beta": 1.004,
+   "fit": true,
+   "nights": 28,
+   "perp": "GMEUSDT",
+   "r2": 0.991,
+   "spot": "RGMEUSDT",
+   "ticker": "GME",
+   "typical_bp": 86.0
+  },
+  {
+   "beta": 0.951,
+   "fit": true,
+   "nights": 28,
+   "perp": "GNRCUSDT",
+   "r2": 0.822,
+   "spot": "RGNRCUSDT",
+   "ticker": "GNRC",
+   "typical_bp": 213.3
+  },
+  {
+   "beta": 1.009,
+   "fit": true,
+   "nights": 28,
+   "perp": "GOOGLUSDT",
+   "r2": 0.999,
+   "spot": "RGOOGLUSDT",
+   "ticker": "GOOGL",
+   "typical_bp": 118.9
+  },
+  {
+   "beta": 0.975,
+   "fit": true,
+   "nights": 28,
+   "perp": "GPROUSDT",
+   "r2": 0.93,
+   "spot": "RGPROUSDT",
+   "ticker": "GPRO",
+   "typical_bp": 270.3
+  },
+  {
+   "beta": 0.993,
+   "fit": true,
+   "nights": 28,
+   "perp": "GSUSDT",
+   "r2": 0.904,
+   "spot": "RGSUSDT",
+   "ticker": "GS",
+   "typical_bp": 116.3
+  },
+  {
+   "beta": 1.021,
+   "fit": true,
+   "nights": 28,
+   "perp": "GTLBUSDT",
+   "r2": 0.975,
+   "spot": "RGTLBUSDT",
+   "ticker": "GTLB",
+   "typical_bp": 198.5
+  },
+  {
+   "beta": 0.922,
+   "fit": true,
+   "nights": 28,
+   "perp": "HDUSDT",
+   "r2": 0.896,
+   "spot": "RHDUSDT",
+   "ticker": "HD",
+   "typical_bp": 71.8
+  },
+  {
+   "beta": 0.842,
+   "fit": true,
+   "nights": 28,
+   "perp": "HLTUSDT",
+   "r2": 0.734,
+   "spot": "RHLTUSDT",
+   "ticker": "HLT",
+   "typical_bp": 39.4
+  },
+  {
+   "beta": 1.008,
+   "fit": true,
+   "nights": 28,
+   "perp": "HOODUSDT",
+   "r2": 0.999,
+   "spot": "RHOODUSDT",
+   "ticker": "HOOD",
+   "typical_bp": 230.4
+  },
+  {
+   "beta": 0.975,
+   "fit": true,
+   "nights": 28,
+   "perp": "HPEUSDT",
+   "r2": 0.982,
+   "spot": "RHPEUSDT",
+   "ticker": "HPE",
+   "typical_bp": 317.6
+  },
+  {
+   "beta": 0.969,
+   "fit": true,
+   "nights": 28,
+   "perp": "HUTUSDT",
+   "r2": 0.989,
+   "spot": "RHUTUSDT",
+   "ticker": "HUT",
+   "typical_bp": 478.5
+  },
+  {
+   "beta": 1.138,
+   "fit": true,
+   "nights": 28,
+   "perp": "IBBUSDT",
+   "r2": 0.94,
+   "spot": "RIBBUSDT",
+   "ticker": "IBB",
+   "typical_bp": 73.8
+  },
+  {
+   "beta": 1.023,
+   "fit": true,
+   "nights": 28,
+   "perp": "IBITUSDT",
+   "r2": 0.995,
+   "spot": "RIBITUSDT",
+   "ticker": "IBIT",
+   "typical_bp": 233.6
+  },
+  {
+   "beta": 1.041,
+   "fit": true,
+   "nights": 28,
+   "perp": "IBKRUSDT",
+   "r2": 0.981,
+   "spot": "RIBKRUSDT",
+   "ticker": "IBKR",
+   "typical_bp": 156.2
+  },
+  {
+   "beta": 0.996,
+   "fit": true,
+   "nights": 28,
+   "perp": "IBMUSDT",
+   "r2": 0.981,
+   "spot": "RIBMUSDT",
+   "ticker": "IBM",
+   "typical_bp": 101.2
+  },
+  {
+   "beta": 1.094,
+   "fit": true,
+   "nights": 28,
+   "perp": "INDAUSDT",
+   "r2": 0.892,
+   "spot": "RINDAUSDT",
+   "ticker": "INDA",
+   "typical_bp": 58.2
+  },
+  {
+   "beta": 1.011,
+   "fit": true,
+   "nights": 28,
+   "perp": "INFQUSDT",
+   "r2": 0.989,
+   "spot": "RINFQUSDT",
+   "ticker": "INFQ",
+   "typical_bp": 280.5
+  },
+  {
+   "beta": 1.003,
+   "fit": true,
+   "nights": 28,
+   "perp": "INTCUSDT",
+   "r2": 1.0,
+   "spot": "RINTCUSDT",
+   "ticker": "INTC",
+   "typical_bp": 253.5
+  },
+  {
+   "beta": 0.997,
+   "fit": true,
+   "nights": 28,
+   "perp": "INTWUSDT",
+   "r2": 0.999,
+   "spot": "RINTWUSDT",
+   "ticker": "INTW",
+   "typical_bp": 486.1
+  },
+  {
+   "beta": 1.004,
+   "fit": true,
+   "nights": 28,
+   "perp": "IONQUSDT",
+   "r2": 0.998,
+   "spot": "RIONQUSDT",
+   "ticker": "IONQ",
+   "typical_bp": 378.5
+  },
+  {
+   "beta": 0.999,
+   "fit": true,
+   "nights": 28,
+   "perp": "IRENUSDT",
+   "r2": 1.0,
+   "spot": "RIRENUSDT",
+   "ticker": "IREN",
+   "typical_bp": 533.7
+  },
+  {
+   "beta": 1.095,
+   "fit": true,
+   "nights": 28,
+   "perp": "ISRGUSDT",
+   "r2": 0.876,
+   "spot": "RISRGUSDT",
+   "ticker": "ISRG",
+   "typical_bp": 99.3
+  },
+  {
+   "beta": 0.971,
+   "fit": true,
+   "nights": 28,
+   "perp": "IWMUSDT",
+   "r2": 0.971,
+   "spot": "RIWMUSDT",
+   "ticker": "IWM",
+   "typical_bp": 63.2
+  },
+  {
+   "beta": 1.008,
+   "fit": true,
+   "nights": 28,
+   "perp": "JDUSDT",
+   "r2": 0.991,
+   "spot": "RJDUSDT",
+   "ticker": "JD",
+   "typical_bp": 158.9
+  },
+  {
+   "beta": 0.987,
+   "fit": true,
+   "nights": 28,
+   "perp": "JEPQUSDT",
+   "r2": 0.971,
+   "spot": "RJEPQUSDT",
+   "ticker": "JEPQ",
+   "typical_bp": 69.8
+  },
+  {
+   "beta": 1.015,
+   "fit": true,
+   "nights": 28,
+   "perp": "JMKEUSDT",
+   "r2": 0.674,
+   "spot": "RJMKEUSDT",
+   "ticker": "JMKE",
+   "typical_bp": 143.5
   },
   {
    "beta": 0.994,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
+   "perp": "JOBYUSDT",
+   "r2": 0.907,
+   "spot": "RJOBYUSDT",
+   "ticker": "JOBY",
+   "typical_bp": 281.9
+  },
+  {
+   "beta": 0.945,
+   "fit": true,
+   "nights": 28,
+   "perp": "JPMUSDT",
+   "r2": 0.937,
+   "spot": "RJPMUSDT",
+   "ticker": "JPM",
+   "typical_bp": 51.1
+  },
+  {
+   "beta": 1.04,
+   "fit": true,
+   "nights": 28,
+   "perp": "KLACUSDT",
+   "r2": 0.985,
+   "spot": "RKLACUSDT",
+   "ticker": "KLAC",
+   "typical_bp": 280.6
+  },
+  {
+   "beta": 0.983,
+   "fit": true,
+   "nights": 28,
+   "perp": "KOUSDT",
+   "r2": 0.982,
+   "spot": "RKOUSDT",
+   "ticker": "KO",
+   "typical_bp": 74.2
+  },
+  {
+   "beta": 1.115,
+   "fit": true,
+   "nights": 28,
+   "perp": "KODUSDT",
+   "r2": 0.907,
+   "spot": "RKODUSDT",
+   "ticker": "KOD",
+   "typical_bp": 179.8
+  },
+  {
+   "beta": 0.973,
+   "fit": true,
+   "nights": 28,
+   "perp": "KOPNUSDT",
+   "r2": 0.958,
+   "spot": "RKOPNUSDT",
+   "ticker": "KOPN",
+   "typical_bp": 271.2
+  },
+  {
+   "beta": 1.002,
+   "fit": true,
+   "nights": 28,
+   "perp": "KORUUSDT",
+   "r2": 1.0,
+   "spot": "RKORUUSDT",
+   "ticker": "KORU",
+   "typical_bp": 826.4
+  },
+  {
+   "beta": 1.028,
+   "fit": true,
+   "nights": 28,
+   "perp": "KSTRUSDT",
+   "r2": 0.986,
+   "spot": "RKSTRUSDT",
+   "ticker": "KSTR",
+   "typical_bp": 188.2
+  },
+  {
+   "beta": 1.003,
+   "fit": true,
+   "nights": 28,
+   "perp": "KTOSUSDT",
+   "r2": 0.959,
+   "spot": "RKTOSUSDT",
+   "ticker": "KTOS",
+   "typical_bp": 179.0
+  },
+  {
+   "beta": 1.073,
+   "fit": true,
+   "nights": 28,
+   "perp": "KWEBUSDT",
+   "r2": 0.963,
+   "spot": "RKWEBUSDT",
+   "ticker": "KWEB",
+   "typical_bp": 101.3
+  },
+  {
+   "beta": 1.041,
+   "fit": true,
+   "nights": 28,
+   "perp": "LENUSDT",
+   "r2": 0.934,
+   "spot": "RLENUSDT",
+   "ticker": "LEN",
+   "typical_bp": 135.8
+  },
+  {
+   "beta": 0.893,
+   "fit": true,
+   "nights": 28,
+   "perp": "LINUSDT",
+   "r2": 0.768,
+   "spot": "RLINUSDT",
+   "ticker": "LIN",
+   "typical_bp": 56.5
+  },
+  {
+   "beta": 0.997,
+   "fit": true,
+   "nights": 28,
+   "perp": "LITEUSDT",
+   "r2": 1.0,
+   "spot": "RLITEUSDT",
+   "ticker": "LITE",
+   "typical_bp": 525.3
+  },
+  {
+   "beta": 0.983,
+   "fit": true,
+   "nights": 28,
+   "perp": "LLYUSDT",
+   "r2": 0.977,
+   "spot": "RLLYUSDT",
+   "ticker": "LLY",
+   "typical_bp": 75.6
+  },
+  {
+   "beta": 1.29,
+   "fit": true,
+   "nights": 28,
+   "perp": "LMTUSDT",
+   "r2": 0.872,
+   "spot": "RLMTUSDT",
+   "ticker": "LMT",
+   "typical_bp": 64.5
+  },
+  {
+   "beta": 1.081,
+   "fit": true,
+   "nights": 28,
+   "perp": "LNGUSDT",
+   "r2": 0.906,
+   "spot": "RLNGUSDT",
+   "ticker": "LNG",
+   "typical_bp": 90.9
+  },
+  {
+   "beta": 1.009,
+   "fit": true,
+   "nights": 28,
+   "perp": "LRCXUSDT",
+   "r2": 0.997,
+   "spot": "RLRCXUSDT",
+   "ticker": "LRCX",
+   "typical_bp": 297.6
+  },
+  {
+   "beta": 1.117,
+   "fit": true,
+   "nights": 28,
+   "perp": "LWLGUSDT",
+   "r2": 0.939,
+   "spot": "RLWLGUSDT",
+   "ticker": "LWLG",
+   "typical_bp": 487.6
+  },
+  {
+   "beta": 0.973,
+   "fit": true,
+   "nights": 28,
+   "perp": "LYTEUSDT",
+   "r2": 0.986,
+   "spot": "RLYTEUSDT",
+   "ticker": "LYTE",
+   "typical_bp": 434.8
+  },
+  {
+   "beta": 1.053,
+   "fit": true,
+   "nights": 28,
+   "perp": "MARUSDT",
+   "r2": 0.812,
+   "spot": "RMARUSDT",
+   "ticker": "MAR",
+   "typical_bp": 47.7
+  },
+  {
+   "beta": 1.026,
+   "fit": true,
+   "nights": 28,
+   "perp": "MARAUSDT",
+   "r2": 0.993,
+   "spot": "RMARAUSDT",
+   "ticker": "MARA",
+   "typical_bp": 400.8
+  },
+  {
+   "beta": 0.949,
+   "fit": true,
+   "nights": 28,
+   "perp": "MCDUSDT",
+   "r2": 0.975,
+   "spot": "RMCDUSDT",
+   "ticker": "MCD",
+   "typical_bp": 83.0
+  },
+  {
+   "beta": 1.04,
+   "fit": true,
+   "nights": 28,
+   "perp": "MDBUSDT",
+   "r2": 0.977,
+   "spot": "RMDBUSDT",
+   "ticker": "MDB",
+   "typical_bp": 180.5
+  },
+  {
+   "beta": 0.981,
+   "fit": true,
+   "nights": 28,
+   "perp": "MELIUSDT",
+   "r2": 0.98,
+   "spot": "RMELIUSDT",
+   "ticker": "MELI",
+   "typical_bp": 85.6
+  },
+  {
+   "beta": 1.013,
+   "fit": true,
+   "nights": 28,
+   "perp": "METAUSDT",
+   "r2": 0.999,
+   "spot": "RMETAUSDT",
+   "ticker": "META",
+   "typical_bp": 148.9
+  },
+  {
+   "beta": 1.013,
+   "fit": true,
+   "nights": 28,
+   "perp": "METUUSDT",
+   "r2": 0.995,
+   "spot": "RMETUUSDT",
+   "ticker": "METU",
+   "typical_bp": 270.2
+  },
+  {
+   "beta": 0.939,
+   "fit": true,
+   "nights": 28,
+   "perp": "MOUSDT",
+   "r2": 0.855,
+   "spot": "RMOUSDT",
+   "ticker": "MO",
+   "typical_bp": 62.6
+  },
+  {
+   "beta": 1.001,
+   "fit": true,
+   "nights": 28,
+   "perp": "MPUSDT",
+   "r2": 0.985,
+   "spot": "RMPUSDT",
+   "ticker": "MP",
+   "typical_bp": 248.2
+  },
+  {
+   "beta": 0.902,
+   "fit": true,
+   "nights": 28,
+   "perp": "MRKUSDT",
+   "r2": 0.894,
+   "spot": "RMRKUSDT",
+   "ticker": "MRK",
+   "typical_bp": 90.9
+  },
+  {
+   "beta": 1.009,
+   "fit": true,
+   "nights": 28,
+   "perp": "MRNAUSDT",
+   "r2": 0.997,
+   "spot": "RMRNAUSDT",
+   "ticker": "MRNA",
+   "typical_bp": 259.2
+  },
+  {
+   "beta": 0.998,
+   "fit": true,
+   "nights": 28,
+   "perp": "MRVLUSDT",
+   "r2": 1.0,
+   "spot": "RMRVLUSDT",
+   "ticker": "MRVL",
+   "typical_bp": 482.9
+  },
+  {
+   "beta": 1.032,
+   "fit": true,
+   "nights": 28,
+   "perp": "MSCIUSDT",
+   "r2": 0.928,
+   "spot": "RMSCIUSDT",
+   "ticker": "MSCI",
+   "typical_bp": 86.1
+  },
+  {
+   "beta": 1.009,
+   "fit": true,
+   "nights": 28,
+   "perp": "MSFTUSDT",
+   "r2": 0.998,
+   "spot": "RMSFTUSDT",
+   "ticker": "MSFT",
+   "typical_bp": 88.1
+  },
+  {
+   "beta": 1.046,
+   "fit": true,
+   "nights": 28,
+   "perp": "MSFUUSDT",
+   "r2": 0.984,
+   "spot": "RMSFUUSDT",
+   "ticker": "MSFU",
+   "typical_bp": 198.9
+  },
+  {
+   "beta": 1.005,
+   "fit": true,
+   "nights": 28,
+   "perp": "MSTRUSDT",
+   "r2": 1.0,
+   "spot": "RMSTRUSDT",
+   "ticker": "MSTR",
+   "typical_bp": 325.6
+  },
+  {
+   "beta": 1.009,
+   "fit": true,
+   "nights": 28,
+   "perp": "MSTUUSDT",
+   "r2": 0.998,
+   "spot": "RMSTUUSDT",
+   "ticker": "MSTU",
+   "typical_bp": 666.3
+  },
+  {
+   "beta": 1.003,
+   "fit": true,
+   "nights": 28,
+   "perp": "MUUSDT",
+   "r2": 1.0,
+   "spot": "RMUUSDT",
+   "ticker": "MU",
+   "typical_bp": 469.6
+  },
+  {
+   "beta": 0.956,
+   "fit": true,
+   "nights": 28,
+   "perp": "MUFGUSDT",
+   "r2": 0.826,
+   "spot": "RMUFGUSDT",
+   "ticker": "MUFG",
+   "typical_bp": 102.9
+  },
+  {
+   "beta": 1.0,
+   "fit": true,
+   "nights": 28,
+   "perp": "MUUUSDT",
+   "r2": 1.0,
+   "spot": "RMUUUSDT",
+   "ticker": "MUU",
+   "typical_bp": 918.1
+  },
+  {
+   "beta": 0.989,
+   "fit": true,
+   "nights": 28,
+   "perp": "MVLLUSDT",
+   "r2": 0.999,
+   "spot": "RMVLLUSDT",
+   "ticker": "MVLL",
+   "typical_bp": 936.5
+  },
+  {
+   "beta": 1.002,
+   "fit": true,
+   "nights": 28,
+   "perp": "NBISUSDT",
+   "r2": 1.0,
+   "spot": "RNBISUSDT",
+   "ticker": "NBIS",
+   "typical_bp": 563.5
+  },
+  {
+   "beta": 0.995,
+   "fit": true,
+   "nights": 28,
+   "perp": "NETUSDT",
+   "r2": 0.987,
+   "spot": "RNETUSDT",
+   "ticker": "NET",
+   "typical_bp": 203.9
+  },
+  {
+   "beta": 1.038,
+   "fit": true,
+   "nights": 28,
+   "perp": "NFLXUSDT",
+   "r2": 0.991,
+   "spot": "RNFLXUSDT",
+   "ticker": "NFLX",
+   "typical_bp": 107.6
+  },
+  {
+   "beta": 0.994,
+   "fit": true,
+   "nights": 28,
+   "perp": "NIOUSDT",
+   "r2": 0.98,
+   "spot": "RNIOUSDT",
+   "ticker": "NIO",
+   "typical_bp": 308.6
+  },
+  {
+   "beta": 0.995,
+   "fit": true,
+   "nights": 28,
+   "perp": "NKEUSDT",
+   "r2": 0.982,
+   "spot": "RNKEUSDT",
+   "ticker": "NKE",
+   "typical_bp": 99.1
+  },
+  {
+   "beta": 1.099,
+   "fit": true,
+   "nights": 28,
+   "perp": "NOCUSDT",
+   "r2": 0.782,
+   "spot": "RNOCUSDT",
+   "ticker": "NOC",
+   "typical_bp": 77.0
+  },
+  {
+   "beta": 0.985,
+   "fit": true,
+   "nights": 28,
+   "perp": "NOWUSDT",
+   "r2": 0.983,
+   "spot": "RNOWUSDT",
+   "ticker": "NOW",
+   "typical_bp": 163.7
+  },
+  {
+   "beta": 0.996,
+   "fit": true,
+   "nights": 28,
    "perp": "NTAPUSDT",
    "r2": 0.962,
    "spot": "RNTAPUSDT",
    "ticker": "NTAP",
-   "typical_bp": 151.0
+   "typical_bp": 192.6
   },
   {
    "fit": null,
@@ -1889,320 +1893,322 @@
   {
    "beta": 1.008,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "NVDAUSDT",
    "r2": 1.0,
    "spot": "RNVDAUSDT",
    "ticker": "NVDA",
-   "typical_bp": 270.6
+   "typical_bp": 271.0
   },
   {
    "beta": 1.01,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "NVDLUSDT",
-   "r2": 0.999,
+   "r2": 1.0,
    "spot": "RNVDLUSDT",
    "ticker": "NVDL",
-   "typical_bp": 550.5
+   "typical_bp": 553.9
   },
   {
-   "beta": 0.933,
+   "beta": 0.988,
    "fit": true,
    "nights": 13,
    "perp": "NVOUSDT",
-   "r2": 0.883,
+   "r2": 0.885,
    "spot": "RNVOUSDT",
    "ticker": "NVO",
-   "typical_bp": 25.4
+   "typical_bp": 33.5
   },
   {
-   "beta": 1.031,
+   "beta": 1.079,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "NVSUSDT",
-   "r2": 0.868,
+   "r2": 0.867,
    "spot": "RNVSUSDT",
    "ticker": "NVS",
-   "typical_bp": 60.6
+   "typical_bp": 60.0
   },
   {
-   "beta": 1.003,
+   "beta": 1.001,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "OKLOUSDT",
    "r2": 0.99,
    "spot": "ROKLOUSDT",
    "ticker": "OKLO",
-   "typical_bp": 312.4
+   "typical_bp": 343.2
   },
   {
-   "beta": 1.027,
+   "beta": 1.024,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "OKTAUSDT",
-   "r2": 0.984,
+   "r2": 0.98,
    "spot": "ROKTAUSDT",
    "ticker": "OKTA",
-   "typical_bp": 258.1
+   "typical_bp": 254.5
   },
   {
-   "beta": 1.003,
+   "beta": 0.999,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "ONDSUSDT",
-   "r2": 0.993,
+   "r2": 0.992,
    "spot": "RONDSUSDT",
    "ticker": "ONDS",
-   "typical_bp": 323.8
-  },
-  {
-   "fit": null,
-   "nights": 0,
-   "perp": "ORCLUSDT",
-   "spot": "RORCLUSDT",
-   "ticker": "ORCL",
-   "why": "BitgetError"
-  },
-  {
-   "beta": 0.947,
-   "fit": true,
-   "nights": 29,
-   "perp": "OSSUSDT",
-   "r2": 0.924,
-   "spot": "ROSSUSDT",
-   "ticker": "OSS",
-   "typical_bp": 252.0
-  },
-  {
-   "beta": 1.025,
-   "fit": true,
-   "nights": 29,
-   "perp": "OUSTUSDT",
-   "r2": 0.983,
-   "spot": "ROUSTUSDT",
-   "ticker": "OUST",
-   "typical_bp": 342.6
-  },
-  {
-   "beta": 1.039,
-   "fit": true,
-   "nights": 29,
-   "perp": "OXYUSDT",
-   "r2": 0.96,
-   "spot": "ROXYUSDT",
-   "ticker": "OXY",
-   "typical_bp": 107.6
-  },
-  {
-   "beta": 1.007,
-   "fit": true,
-   "nights": 29,
-   "perp": "PANWUSDT",
-   "r2": 0.99,
-   "spot": "RPANWUSDT",
-   "ticker": "PANW",
-   "typical_bp": 178.1
-  },
-  {
-   "beta": 0.893,
-   "fit": true,
-   "nights": 29,
-   "perp": "PATHUSDT",
-   "r2": 0.892,
-   "spot": "RPATHUSDT",
-   "ticker": "PATH",
-   "typical_bp": 145.3
-  },
-  {
-   "beta": 1.036,
-   "fit": true,
-   "nights": 29,
-   "perp": "PCVXUSDT",
-   "r2": 0.993,
-   "spot": "RPCVXUSDT",
-   "ticker": "PCVX",
-   "typical_bp": 122.0
-  },
-  {
-   "beta": 1.017,
-   "fit": true,
-   "nights": 29,
-   "perp": "PDDUSDT",
-   "r2": 0.994,
-   "spot": "RPDDUSDT",
-   "ticker": "PDD",
-   "typical_bp": 137.9
-  },
-  {
-   "beta": 0.997,
-   "fit": true,
-   "nights": 29,
-   "perp": "PENGUSDT",
-   "r2": 0.992,
-   "spot": "RPENGUSDT",
-   "ticker": "PENG",
-   "typical_bp": 428.5
-  },
-  {
-   "beta": 1.036,
-   "fit": true,
-   "nights": 29,
-   "perp": "PEPUSDT",
-   "r2": 0.967,
-   "spot": "RPEPUSDT",
-   "ticker": "PEP",
-   "typical_bp": 98.7
-  },
-  {
-   "beta": 1.025,
-   "fit": true,
-   "nights": 29,
-   "perp": "PFEUSDT",
-   "r2": 0.974,
-   "spot": "RPFEUSDT",
-   "ticker": "PFE",
-   "typical_bp": 68.4
-  },
-  {
-   "beta": 1.065,
-   "fit": true,
-   "nights": 29,
-   "perp": "PGUSDT",
-   "r2": 0.897,
-   "spot": "RPGUSDT",
-   "ticker": "PG",
-   "typical_bp": 46.8
-  },
-  {
-   "beta": 1.011,
-   "fit": true,
-   "nights": 29,
-   "perp": "PLTRUSDT",
-   "r2": 0.998,
-   "spot": "RPLTRUSDT",
-   "ticker": "PLTR",
-   "typical_bp": 118.3
-  },
-  {
-   "beta": 1.008,
-   "fit": true,
-   "nights": 29,
-   "perp": "POETUSDT",
-   "r2": 0.991,
-   "spot": "RPOETUSDT",
-   "ticker": "POET",
-   "typical_bp": 378.5
-  },
-  {
-   "beta": 1.017,
-   "fit": true,
-   "nights": 29,
-   "perp": "PURRUSDT",
-   "r2": 0.993,
-   "spot": "RPURRUSDT",
-   "ticker": "PURR",
-   "typical_bp": 220.3
-  },
-  {
-   "beta": 1.033,
-   "fit": true,
-   "nights": 29,
-   "perp": "PYPLUSDT",
-   "r2": 0.965,
-   "spot": "RPYPLUSDT",
-   "ticker": "PYPL",
-   "typical_bp": 118.6
-  },
-  {
-   "beta": 0.983,
-   "fit": true,
-   "nights": 29,
-   "perp": "QBTSUSDT",
-   "r2": 0.98,
-   "spot": "RQBTSUSDT",
-   "ticker": "QBTS",
-   "typical_bp": 316.4
-  },
-  {
-   "beta": 0.971,
-   "fit": true,
-   "nights": 29,
-   "perp": "QCOMUSDT",
-   "r2": 0.994,
-   "spot": "RQCOMUSDT",
-   "ticker": "QCOM",
-   "typical_bp": 120.7
-  },
-  {
-   "beta": 1.051,
-   "fit": true,
-   "nights": 29,
-   "perp": "QLDUSDT",
-   "r2": 0.988,
-   "spot": "RQLDUSDT",
-   "ticker": "QLD",
-   "typical_bp": 188.8
-  },
-  {
-   "beta": 1.019,
-   "fit": true,
-   "nights": 29,
-   "perp": "QQQUSDT",
-   "r2": 0.999,
-   "spot": "RQQQUSDT",
-   "ticker": "QQQ",
-   "typical_bp": 98.3
-  },
-  {
-   "beta": 1.007,
-   "fit": true,
-   "nights": 29,
-   "perp": "QUBTUSDT",
-   "r2": 0.968,
-   "spot": "RQUBTUSDT",
-   "ticker": "QUBT",
-   "typical_bp": 237.3
-  },
-  {
-   "beta": 0.997,
-   "fit": true,
-   "nights": 29,
-   "perp": "RAMUSDT",
-   "r2": 0.999,
-   "spot": "RRAMUSDT",
-   "ticker": "RAM",
-   "typical_bp": 742.3
+   "typical_bp": 313.3
   },
   {
    "beta": 1.0,
    "fit": true,
-   "nights": 29,
-   "perp": "RDDTUSDT",
-   "r2": 0.973,
-   "spot": "RRDDTUSDT",
-   "ticker": "RDDT",
-   "typical_bp": 212.5
+   "nights": 28,
+   "perp": "ORCLUSDT",
+   "r2": 1.0,
+   "spot": "RORCLUSDT",
+   "ticker": "ORCL",
+   "typical_bp": 243.2
+  },
+  {
+   "beta": 0.972,
+   "fit": true,
+   "nights": 28,
+   "perp": "OSSUSDT",
+   "r2": 0.933,
+   "spot": "ROSSUSDT",
+   "ticker": "OSS",
+   "typical_bp": 257.9
+  },
+  {
+   "beta": 1.025,
+   "fit": true,
+   "nights": 28,
+   "perp": "OUSTUSDT",
+   "r2": 0.983,
+   "spot": "ROUSTUSDT",
+   "ticker": "OUST",
+   "typical_bp": 352.9
+  },
+  {
+   "beta": 1.037,
+   "fit": true,
+   "nights": 28,
+   "perp": "OXYUSDT",
+   "r2": 0.954,
+   "spot": "ROXYUSDT",
+   "ticker": "OXY",
+   "typical_bp": 101.9
   },
   {
    "beta": 1.008,
    "fit": true,
-   "nights": 29,
-   "perp": "RDWUSDT",
-   "r2": 0.983,
-   "spot": "RRDWUSDT",
-   "ticker": "RDW",
-   "typical_bp": 307.2
+   "nights": 28,
+   "perp": "PANWUSDT",
+   "r2": 0.99,
+   "spot": "RPANWUSDT",
+   "ticker": "PANW",
+   "typical_bp": 187.2
   },
   {
-   "beta": 0.986,
+   "beta": 0.915,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
+   "perp": "PATHUSDT",
+   "r2": 0.879,
+   "spot": "RPATHUSDT",
+   "ticker": "PATH",
+   "typical_bp": 141.7
+  },
+  {
+   "beta": 1.037,
+   "fit": true,
+   "nights": 28,
+   "perp": "PCVXUSDT",
+   "r2": 0.993,
+   "spot": "RPCVXUSDT",
+   "ticker": "PCVX",
+   "typical_bp": 129.3
+  },
+  {
+   "beta": 1.011,
+   "fit": true,
+   "nights": 28,
+   "perp": "PDDUSDT",
+   "r2": 0.994,
+   "spot": "RPDDUSDT",
+   "ticker": "PDD",
+   "typical_bp": 134.9
+  },
+  {
+   "beta": 0.993,
+   "fit": true,
+   "nights": 28,
+   "perp": "PENGUSDT",
+   "r2": 0.992,
+   "spot": "RPENGUSDT",
+   "ticker": "PENG",
+   "typical_bp": 421.8
+  },
+  {
+   "beta": 1.037,
+   "fit": true,
+   "nights": 28,
+   "perp": "PEPUSDT",
+   "r2": 0.959,
+   "spot": "RPEPUSDT",
+   "ticker": "PEP",
+   "typical_bp": 96.5
+  },
+  {
+   "beta": 1.039,
+   "fit": true,
+   "nights": 28,
+   "perp": "PFEUSDT",
+   "r2": 0.976,
+   "spot": "RPFEUSDT",
+   "ticker": "PFE",
+   "typical_bp": 63.4
+  },
+  {
+   "beta": 1.027,
+   "fit": true,
+   "nights": 28,
+   "perp": "PGUSDT",
+   "r2": 0.855,
+   "spot": "RPGUSDT",
+   "ticker": "PG",
+   "typical_bp": 44.8
+  },
+  {
+   "beta": 1.009,
+   "fit": true,
+   "nights": 28,
+   "perp": "PLTRUSDT",
+   "r2": 0.999,
+   "spot": "RPLTRUSDT",
+   "ticker": "PLTR",
+   "typical_bp": 118.0
+  },
+  {
+   "beta": 1.006,
+   "fit": true,
+   "nights": 28,
+   "perp": "POETUSDT",
+   "r2": 0.991,
+   "spot": "RPOETUSDT",
+   "ticker": "POET",
+   "typical_bp": 382.5
+  },
+  {
+   "beta": 1.017,
+   "fit": true,
+   "nights": 28,
+   "perp": "PURRUSDT",
+   "r2": 0.995,
+   "spot": "RPURRUSDT",
+   "ticker": "PURR",
+   "typical_bp": 232.7
+  },
+  {
+   "beta": 1.017,
+   "fit": true,
+   "nights": 28,
+   "perp": "PYPLUSDT",
+   "r2": 0.955,
+   "spot": "RPYPLUSDT",
+   "ticker": "PYPL",
+   "typical_bp": 111.9
+  },
+  {
+   "beta": 0.981,
+   "fit": true,
+   "nights": 28,
+   "perp": "QBTSUSDT",
+   "r2": 0.98,
+   "spot": "RQBTSUSDT",
+   "ticker": "QBTS",
+   "typical_bp": 325.6
+  },
+  {
+   "beta": 0.982,
+   "fit": true,
+   "nights": 28,
+   "perp": "QCOMUSDT",
+   "r2": 0.996,
+   "spot": "RQCOMUSDT",
+   "ticker": "QCOM",
+   "typical_bp": 119.5
+  },
+  {
+   "beta": 1.051,
+   "fit": true,
+   "nights": 28,
+   "perp": "QLDUSDT",
+   "r2": 0.987,
+   "spot": "RQLDUSDT",
+   "ticker": "QLD",
+   "typical_bp": 184.5
+  },
+  {
+   "beta": 1.019,
+   "fit": true,
+   "nights": 28,
+   "perp": "QQQUSDT",
+   "r2": 0.999,
+   "spot": "RQQQUSDT",
+   "ticker": "QQQ",
+   "typical_bp": 95.4
+  },
+  {
+   "beta": 1.006,
+   "fit": true,
+   "nights": 28,
+   "perp": "QUBTUSDT",
+   "r2": 0.966,
+   "spot": "RQUBTUSDT",
+   "ticker": "QUBT",
+   "typical_bp": 238.7
+  },
+  {
+   "beta": 0.996,
+   "fit": true,
+   "nights": 28,
+   "perp": "RAMUSDT",
+   "r2": 1.0,
+   "spot": "RRAMUSDT",
+   "ticker": "RAM",
+   "typical_bp": 750.4
+  },
+  {
+   "beta": 1.009,
+   "fit": true,
+   "nights": 28,
+   "perp": "RDDTUSDT",
+   "r2": 0.969,
+   "spot": "RRDDTUSDT",
+   "ticker": "RDDT",
+   "typical_bp": 197.8
+  },
+  {
+   "beta": 1.007,
+   "fit": true,
+   "nights": 28,
+   "perp": "RDWUSDT",
+   "r2": 0.982,
+   "spot": "RRDWUSDT",
+   "ticker": "RDW",
+   "typical_bp": 301.8
+  },
+  {
+   "beta": 0.983,
+   "fit": true,
+   "nights": 28,
    "perp": "RGTIUSDT",
    "r2": 0.982,
    "spot": "RRGTIUSDT",
    "ticker": "RGTI",
-   "typical_bp": 315.5
+   "typical_bp": 335.9
   },
   {
    "beta": 1.024,
@@ -2215,81 +2221,81 @@
    "typical_bp": 211.7
   },
   {
-   "beta": 1.002,
+   "beta": 0.997,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "RKLBUSDT",
-   "r2": 0.998,
+   "r2": 0.999,
    "spot": "RRKLBUSDT",
    "ticker": "RKLB",
-   "typical_bp": 217.9
+   "typical_bp": 240.5
   },
   {
-   "beta": 0.99,
+   "beta": 0.981,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "ROKUSDT",
-   "r2": 0.937,
+   "r2": 0.949,
    "spot": "RROKUSDT",
    "ticker": "ROK",
-   "typical_bp": 114.1
+   "typical_bp": 105.2
   },
   {
-   "beta": 1.005,
+   "beta": 0.995,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "RUMUSDT",
-   "r2": 0.965,
+   "r2": 0.966,
    "spot": "RRUMUSDT",
    "ticker": "RUM",
-   "typical_bp": 258.2
+   "typical_bp": 262.4
   },
   {
-   "beta": 0.944,
+   "beta": 0.945,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "SATLUSDT",
-   "r2": 0.918,
+   "r2": 0.92,
    "spot": "RSATLUSDT",
    "ticker": "SATL",
-   "typical_bp": 330.4
+   "typical_bp": 350.4
   },
   {
-   "beta": 0.92,
+   "beta": 0.873,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "SBUXUSDT",
-   "r2": 0.831,
+   "r2": 0.803,
    "spot": "RSBUXUSDT",
    "ticker": "SBUX",
-   "typical_bp": 74.0
+   "typical_bp": 69.5
   },
   {
-   "beta": 1.013,
+   "beta": 1.008,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "SDGRUSDT",
-   "r2": 0.927,
+   "r2": 0.928,
    "spot": "RSDGRUSDT",
    "ticker": "SDGR",
-   "typical_bp": 251.7
+   "typical_bp": 246.5
   },
   {
-   "beta": 1.015,
+   "beta": 1.016,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "SECZUSDT",
-   "r2": 0.988,
+   "r2": 0.989,
    "spot": "RSECZUSDT",
    "ticker": "SECZ",
-   "typical_bp": 287.5
+   "typical_bp": 293.0
   },
   {
-   "beta": 0.158,
+   "beta": 0.204,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "SGOVUSDT",
-   "r2": 0.057,
+   "r2": 0.077,
    "spot": "RSGOVUSDT",
    "ticker": "SGOV",
    "typical_bp": 1.0
@@ -2297,222 +2303,222 @@
   {
    "beta": 0.993,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "SHAZUSDT",
    "r2": 0.992,
    "spot": "RSHAZUSDT",
    "ticker": "SHAZ",
-   "typical_bp": 489.2
+   "typical_bp": 515.6
   },
   {
-   "beta": 1.06,
+   "beta": 1.059,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "SHOPUSDT",
    "r2": 0.987,
    "spot": "RSHOPUSDT",
    "ticker": "SHOP",
-   "typical_bp": 167.6
+   "typical_bp": 169.1
   },
   {
-   "beta": 0.946,
+   "beta": 0.949,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "SIMOUSDT",
    "r2": 0.946,
    "spot": "RSIMOUSDT",
    "ticker": "SIMO",
-   "typical_bp": 290.9
+   "typical_bp": 280.4
   },
   {
-   "beta": 0.114,
+   "beta": 0.113,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "SITMUSDT",
-   "r2": 0.2,
+   "r2": 0.206,
    "spot": "RSITMUSDT",
    "ticker": "SITM",
-   "typical_bp": 337.5
+   "typical_bp": 321.3
   },
   {
-   "beta": 0.98,
+   "beta": 0.979,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "SKDDUSDT",
    "r2": 0.998,
    "spot": "RSKDDUSDT",
    "ticker": "SKDD",
-   "typical_bp": 765.1
+   "typical_bp": 769.7
   },
   {
-   "beta": 1.005,
+   "beta": 1.003,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "SKHYUSDT",
    "r2": 0.999,
    "spot": "RSKHYUSDT",
    "ticker": "SKHY",
-   "typical_bp": 361.2
+   "typical_bp": 386.2
   },
   {
-   "beta": 0.999,
+   "beta": 0.997,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "SKUUUSDT",
-   "r2": 0.998,
+   "r2": 0.999,
    "spot": "RSKUUUSDT",
    "ticker": "SKUU",
-   "typical_bp": 762.5
+   "typical_bp": 795.4
   },
   {
-   "beta": 0.99,
+   "beta": 0.995,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "SMCIUSDT",
-   "r2": 0.998,
+   "r2": 0.999,
    "spot": "RSMCIUSDT",
    "ticker": "SMCI",
-   "typical_bp": 279.6
+   "typical_bp": 263.9
   },
   {
-   "beta": 1.021,
+   "beta": 1.02,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "SMHUSDT",
    "r2": 0.993,
    "spot": "RSMHUSDT",
    "ticker": "SMH",
-   "typical_bp": 203.9
+   "typical_bp": 226.9
   },
   {
-   "beta": 1.005,
+   "beta": 1.008,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "SMRUSDT",
    "r2": 0.996,
    "spot": "RSMRUSDT",
    "ticker": "SMR",
-   "typical_bp": 353.2
+   "typical_bp": 364.2
   },
   {
    "beta": 0.057,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "SNDKUSDT",
-   "r2": 0.106,
+   "r2": 0.107,
    "spot": "RSNDKUSDT",
    "ticker": "SNDK",
-   "typical_bp": 584.2
+   "typical_bp": 596.6
   },
   {
    "beta": 0.999,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "SNOWUSDT",
    "r2": 0.99,
    "spot": "RSNOWUSDT",
    "ticker": "SNOW",
-   "typical_bp": 233.6
+   "typical_bp": 257.6
   },
   {
-   "beta": 0.98,
+   "beta": 0.988,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "SNPSUSDT",
-   "r2": 0.967,
+   "r2": 0.971,
    "spot": "RSNPSUSDT",
    "ticker": "SNPS",
-   "typical_bp": 153.9
+   "typical_bp": 161.3
   },
   {
    "beta": 0.109,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "SNXXUSDT",
-   "r2": 0.1,
+   "r2": 0.099,
    "spot": "RSNXXUSDT",
    "ticker": "SNXX",
-   "typical_bp": 1144.1
+   "typical_bp": 1184.4
   },
   {
-   "beta": 0.996,
+   "beta": 0.995,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "SOFIUSDT",
-   "r2": 0.984,
+   "r2": 0.982,
    "spot": "RSOFIUSDT",
    "ticker": "SOFI",
-   "typical_bp": 115.5
+   "typical_bp": 142.1
   },
   {
-   "beta": 1.023,
+   "beta": 1.021,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "SONYUSDT",
-   "r2": 0.976,
+   "r2": 0.978,
    "spot": "RSONYUSDT",
    "ticker": "SONY",
-   "typical_bp": 124.2
+   "typical_bp": 119.7
   },
   {
-   "beta": 1.005,
+   "beta": 1.003,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "SOXLUSDT",
-   "r2": 0.999,
+   "r2": 1.0,
    "spot": "RSOXLUSDT",
    "ticker": "SOXL",
-   "typical_bp": 697.9
+   "typical_bp": 827.9
   },
   {
-   "beta": 1.005,
+   "beta": 1.002,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "SOXSUSDT",
-   "r2": 0.998,
+   "r2": 1.0,
    "spot": "RSOXSUSDT",
    "ticker": "SOXS",
-   "typical_bp": 731.1
+   "typical_bp": 831.6
   },
   {
    "beta": 0.095,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "SOXXUSDT",
-   "r2": 0.274,
+   "r2": 0.279,
    "spot": "RSOXXUSDT",
    "ticker": "SOXX",
-   "typical_bp": 220.7
+   "typical_bp": 276.9
   },
   {
-   "beta": 1.016,
+   "beta": 1.009,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "SPCHUSDT",
-   "r2": 0.997,
+   "r2": 0.998,
    "spot": "RSPCHUSDT",
    "ticker": "SPCH",
-   "typical_bp": 467.2
+   "typical_bp": 460.2
   },
   {
-   "beta": 1.019,
+   "beta": 1.007,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "SPCXUSDT",
-   "r2": 0.997,
+   "r2": 0.999,
    "spot": "RSPCXUSDT",
    "ticker": "SPCX",
-   "typical_bp": 235.8
+   "typical_bp": 231.7
   },
   {
-   "beta": 1.143,
+   "beta": 1.144,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "SPIRUSDT",
    "r2": 0.872,
    "spot": "RSPIRUSDT",
    "ticker": "SPIR",
-   "typical_bp": 331.2
+   "typical_bp": 335.6
   },
   {
    "fit": null,
@@ -2523,24 +2529,24 @@
    "why": "too few paired nights"
   },
   {
-   "beta": 0.956,
+   "beta": 0.957,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "SPOTUSDT",
-   "r2": 0.931,
+   "r2": 0.901,
    "spot": "RSPOTUSDT",
    "ticker": "SPOT",
-   "typical_bp": 123.5
+   "typical_bp": 112.2
   },
   {
-   "beta": 1.015,
+   "beta": 1.021,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "SPYUSDT",
-   "r2": 0.998,
+   "r2": 0.999,
    "spot": "RSPYUSDT",
    "ticker": "SPY",
-   "typical_bp": 48.7
+   "typical_bp": 48.6
   },
   {
    "fit": null,
@@ -2551,312 +2557,314 @@
    "why": "too few paired nights"
   },
   {
-   "beta": 0.998,
+   "beta": 1.003,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "SQQQUSDT",
-   "r2": 0.998,
+   "r2": 0.999,
    "spot": "RSQQQUSDT",
    "ticker": "SQQQ",
-   "typical_bp": 287.9
+   "typical_bp": 283.2
   },
   {
-   "beta": 1.005,
+   "beta": 0.998,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "SSPCUSDT",
-   "r2": 0.996,
+   "r2": 0.997,
    "spot": "RSSPCUSDT",
    "ticker": "SSPC",
-   "typical_bp": 512.4
+   "typical_bp": 507.7
   },
   {
-   "beta": 0.984,
+   "beta": 0.985,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "STRCUSDT",
    "r2": 0.978,
    "spot": "RSTRCUSDT",
    "ticker": "STRC",
-   "typical_bp": 43.5
-  },
-  {
-   "beta": 1.044,
-   "fit": true,
-   "nights": 29,
-   "perp": "TBTUSDT",
-   "r2": 0.877,
-   "spot": "RTBTUSDT",
-   "ticker": "TBT",
-   "typical_bp": 74.5
-  },
-  {
-   "beta": 1.073,
-   "fit": true,
-   "nights": 29,
-   "perp": "TEAMUSDT",
-   "r2": 0.927,
-   "spot": "RTEAMUSDT",
-   "ticker": "TEAM",
-   "typical_bp": 210.8
-  },
-  {
-   "beta": 1.009,
-   "fit": true,
-   "nights": 29,
-   "perp": "TEMUSDT",
-   "r2": 0.981,
-   "spot": "RTEMUSDT",
-   "ticker": "TEM",
-   "typical_bp": 301.0
-  },
-  {
-   "beta": 0.983,
-   "fit": true,
-   "nights": 29,
-   "perp": "TERUSDT",
-   "r2": 0.988,
-   "spot": "RTERUSDT",
-   "ticker": "TER",
-   "typical_bp": 349.4
-  },
-  {
-   "beta": 0.987,
-   "fit": true,
-   "nights": 29,
-   "perp": "TLTUSDT",
-   "r2": 0.948,
-   "spot": "RTLTUSDT",
-   "ticker": "TLT",
-   "typical_bp": 29.0
-  },
-  {
-   "beta": 1.044,
-   "fit": true,
-   "nights": 29,
-   "perp": "TMUSDT",
-   "r2": 0.981,
-   "spot": "RTMUSDT",
-   "ticker": "TM",
-   "typical_bp": 108.0
-  },
-  {
-   "beta": 1.043,
-   "fit": true,
-   "nights": 29,
-   "perp": "TMFUSDT",
-   "r2": 0.963,
-   "spot": "RTMFUSDT",
-   "ticker": "TMF",
-   "typical_bp": 89.2
-  },
-  {
-   "beta": 1.004,
-   "fit": true,
-   "nights": 29,
-   "perp": "TQQQUSDT",
-   "r2": 0.998,
-   "spot": "RTQQQUSDT",
-   "ticker": "TQQQ",
-   "typical_bp": 286.7
-  },
-  {
-   "fit": null,
-   "nights": 0,
-   "perp": "TSEMUSDT",
-   "spot": "RTSEMUSDT",
-   "ticker": "TSEM",
-   "why": "BitgetError"
-  },
-  {
-   "beta": 1.007,
-   "fit": true,
-   "nights": 29,
-   "perp": "TSLAUSDT",
-   "r2": 1.0,
-   "spot": "RTSLAUSDT",
-   "ticker": "TSLA",
-   "typical_bp": 222.4
-  },
-  {
-   "beta": 1.006,
-   "fit": true,
-   "nights": 29,
-   "perp": "TSLLUSDT",
-   "r2": 0.999,
-   "spot": "RTSLLUSDT",
-   "ticker": "TSLL",
-   "typical_bp": 419.9
-  },
-  {
-   "beta": 1.006,
-   "fit": true,
-   "nights": 29,
-   "perp": "TSMUSDT",
-   "r2": 0.997,
-   "spot": "RTSMUSDT",
-   "ticker": "TSM",
-   "typical_bp": 189.9
-  },
-  {
-   "beta": 1.012,
-   "fit": true,
-   "nights": 29,
-   "perp": "TTWOUSDT",
-   "r2": 0.99,
-   "spot": "RTTWOUSDT",
-   "ticker": "TTWO",
-   "typical_bp": 155.8
-  },
-  {
-   "beta": 0.997,
-   "fit": true,
-   "nights": 29,
-   "perp": "TWLOUSDT",
-   "r2": 0.938,
-   "spot": "RTWLOUSDT",
-   "ticker": "TWLO",
-   "typical_bp": 181.5
-  },
-  {
-   "beta": 1.03,
-   "fit": true,
-   "nights": 29,
-   "perp": "TWSTUSDT",
-   "r2": 0.988,
-   "spot": "RTWSTUSDT",
-   "ticker": "TWST",
-   "typical_bp": 412.8
-  },
-  {
-   "beta": 1.002,
-   "fit": true,
-   "nights": 29,
-   "perp": "TXNUSDT",
-   "r2": 0.986,
-   "spot": "RTXNUSDT",
-   "ticker": "TXN",
-   "typical_bp": 175.4
-  },
-  {
-   "beta": 1.019,
-   "fit": true,
-   "nights": 29,
-   "perp": "TZAUSDT",
-   "r2": 0.99,
-   "spot": "RTZAUSDT",
-   "ticker": "TZA",
-   "typical_bp": 196.7
-  },
-  {
-   "beta": 0.983,
-   "fit": true,
-   "nights": 29,
-   "perp": "UBERUSDT",
-   "r2": 0.976,
-   "spot": "RUBERUSDT",
-   "ticker": "UBER",
-   "typical_bp": 111.7
-  },
-  {
-   "beta": 1.025,
-   "fit": true,
-   "nights": 29,
-   "perp": "UNHUSDT",
-   "r2": 0.988,
-   "spot": "RUNHUSDT",
-   "ticker": "UNH",
-   "typical_bp": 78.4
-  },
-  {
-   "beta": 1.02,
-   "fit": true,
-   "nights": 29,
-   "perp": "URNMUSDT",
-   "r2": 0.963,
-   "spot": "RURNMUSDT",
-   "ticker": "URNM",
-   "typical_bp": 150.7
-  },
-  {
-   "beta": 1.003,
-   "fit": true,
-   "nights": 29,
-   "perp": "USARUSDT",
-   "r2": 0.998,
-   "spot": "RUSARUSDT",
-   "ticker": "USAR",
-   "typical_bp": 442.8
-  },
-  {
-   "beta": 1.016,
-   "fit": true,
-   "nights": 29,
-   "perp": "UVXYUSDT",
-   "r2": 0.998,
-   "spot": "RUVXYUSDT",
-   "ticker": "UVXY",
-   "typical_bp": 356.8
-  },
-  {
-   "beta": 1.092,
-   "fit": true,
-   "nights": 29,
-   "perp": "VUSDT",
-   "r2": 0.891,
-   "spot": "RVUSDT",
-   "ticker": "V",
-   "typical_bp": 84.2
-  },
-  {
-   "beta": 1.031,
-   "fit": true,
-   "nights": 29,
-   "perp": "VEEVUSDT",
-   "r2": 0.959,
-   "spot": "RVEEVUSDT",
-   "ticker": "VEEV",
-   "typical_bp": 107.4
-  },
-  {
-   "beta": 1.025,
-   "fit": true,
-   "nights": 29,
-   "perp": "VKTXUSDT",
-   "r2": 0.96,
-   "spot": "RVKTXUSDT",
-   "ticker": "VKTX",
-   "typical_bp": 170.4
-  },
-  {
-   "beta": 0.977,
-   "fit": true,
-   "nights": 29,
-   "perp": "VOOUSDT",
-   "r2": 0.938,
-   "spot": "RVOOUSDT",
-   "ticker": "VOO",
-   "typical_bp": 51.8
+   "typical_bp": 46.8
   },
   {
    "beta": 1.032,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
+   "perp": "TBTUSDT",
+   "r2": 0.879,
+   "spot": "RTBTUSDT",
+   "ticker": "TBT",
+   "typical_bp": 73.5
+  },
+  {
+   "beta": 1.062,
+   "fit": true,
+   "nights": 28,
+   "perp": "TEAMUSDT",
+   "r2": 0.934,
+   "spot": "RTEAMUSDT",
+   "ticker": "TEAM",
+   "typical_bp": 213.2
+  },
+  {
+   "beta": 1.009,
+   "fit": true,
+   "nights": 28,
+   "perp": "TEMUSDT",
+   "r2": 0.982,
+   "spot": "RTEMUSDT",
+   "ticker": "TEM",
+   "typical_bp": 306.0
+  },
+  {
+   "beta": 0.977,
+   "fit": true,
+   "nights": 28,
+   "perp": "TERUSDT",
+   "r2": 0.991,
+   "spot": "RTERUSDT",
+   "ticker": "TER",
+   "typical_bp": 305.8
+  },
+  {
+   "beta": 0.988,
+   "fit": true,
+   "nights": 28,
+   "perp": "TLTUSDT",
+   "r2": 0.947,
+   "spot": "RTLTUSDT",
+   "ticker": "TLT",
+   "typical_bp": 31.5
+  },
+  {
+   "beta": 1.039,
+   "fit": true,
+   "nights": 28,
+   "perp": "TMUSDT",
+   "r2": 0.981,
+   "spot": "RTMUSDT",
+   "ticker": "TM",
+   "typical_bp": 103.3
+  },
+  {
+   "beta": 1.042,
+   "fit": true,
+   "nights": 28,
+   "perp": "TMFUSDT",
+   "r2": 0.964,
+   "spot": "RTMFUSDT",
+   "ticker": "TMF",
+   "typical_bp": 92.2
+  },
+  {
+   "beta": 1.009,
+   "fit": true,
+   "nights": 28,
+   "perp": "TQQQUSDT",
+   "r2": 1.0,
+   "spot": "RTQQQUSDT",
+   "ticker": "TQQQ",
+   "typical_bp": 279.4
+  },
+  {
+   "beta": 1.016,
+   "fit": true,
+   "nights": 28,
+   "perp": "TSEMUSDT",
+   "r2": 0.99,
+   "spot": "RTSEMUSDT",
+   "ticker": "TSEM",
+   "typical_bp": 363.3
+  },
+  {
+   "beta": 1.005,
+   "fit": true,
+   "nights": 28,
+   "perp": "TSLAUSDT",
+   "r2": 1.0,
+   "spot": "RTSLAUSDT",
+   "ticker": "TSLA",
+   "typical_bp": 197.4
+  },
+  {
+   "beta": 1.004,
+   "fit": true,
+   "nights": 28,
+   "perp": "TSLLUSDT",
+   "r2": 0.999,
+   "spot": "RTSLLUSDT",
+   "ticker": "TSLL",
+   "typical_bp": 390.5
+  },
+  {
+   "beta": 1.006,
+   "fit": true,
+   "nights": 28,
+   "perp": "TSMUSDT",
+   "r2": 0.999,
+   "spot": "RTSMUSDT",
+   "ticker": "TSM",
+   "typical_bp": 206.6
+  },
+  {
+   "beta": 1.006,
+   "fit": true,
+   "nights": 28,
+   "perp": "TTWOUSDT",
+   "r2": 0.989,
+   "spot": "RTTWOUSDT",
+   "ticker": "TTWO",
+   "typical_bp": 160.8
+  },
+  {
+   "beta": 0.989,
+   "fit": true,
+   "nights": 28,
+   "perp": "TWLOUSDT",
+   "r2": 0.948,
+   "spot": "RTWLOUSDT",
+   "ticker": "TWLO",
+   "typical_bp": 180.8
+  },
+  {
+   "beta": 1.024,
+   "fit": true,
+   "nights": 28,
+   "perp": "TWSTUSDT",
+   "r2": 0.99,
+   "spot": "RTWSTUSDT",
+   "ticker": "TWST",
+   "typical_bp": 405.3
+  },
+  {
+   "beta": 1.002,
+   "fit": true,
+   "nights": 28,
+   "perp": "TXNUSDT",
+   "r2": 0.986,
+   "spot": "RTXNUSDT",
+   "ticker": "TXN",
+   "typical_bp": 179.9
+  },
+  {
+   "beta": 1.011,
+   "fit": true,
+   "nights": 28,
+   "perp": "TZAUSDT",
+   "r2": 0.99,
+   "spot": "RTZAUSDT",
+   "ticker": "TZA",
+   "typical_bp": 192.7
+  },
+  {
+   "beta": 0.989,
+   "fit": true,
+   "nights": 28,
+   "perp": "UBERUSDT",
+   "r2": 0.971,
+   "spot": "RUBERUSDT",
+   "ticker": "UBER",
+   "typical_bp": 112.2
+  },
+  {
+   "beta": 1.026,
+   "fit": true,
+   "nights": 28,
+   "perp": "UNHUSDT",
+   "r2": 0.987,
+   "spot": "RUNHUSDT",
+   "ticker": "UNH",
+   "typical_bp": 72.7
+  },
+  {
+   "beta": 1.019,
+   "fit": true,
+   "nights": 28,
+   "perp": "URNMUSDT",
+   "r2": 0.963,
+   "spot": "RURNMUSDT",
+   "ticker": "URNM",
+   "typical_bp": 154.3
+  },
+  {
+   "beta": 1.004,
+   "fit": true,
+   "nights": 28,
+   "perp": "USARUSDT",
+   "r2": 0.998,
+   "spot": "RUSARUSDT",
+   "ticker": "USAR",
+   "typical_bp": 456.0
+  },
+  {
+   "beta": 1.017,
+   "fit": true,
+   "nights": 28,
+   "perp": "UVXYUSDT",
+   "r2": 0.997,
+   "spot": "RUVXYUSDT",
+   "ticker": "UVXY",
+   "typical_bp": 352.5
+  },
+  {
+   "beta": 1.101,
+   "fit": true,
+   "nights": 28,
+   "perp": "VUSDT",
+   "r2": 0.884,
+   "spot": "RVUSDT",
+   "ticker": "V",
+   "typical_bp": 85.1
+  },
+  {
+   "beta": 1.031,
+   "fit": true,
+   "nights": 28,
+   "perp": "VEEVUSDT",
+   "r2": 0.96,
+   "spot": "RVEEVUSDT",
+   "ticker": "VEEV",
+   "typical_bp": 108.9
+  },
+  {
+   "beta": 1.021,
+   "fit": true,
+   "nights": 28,
+   "perp": "VKTXUSDT",
+   "r2": 0.959,
+   "spot": "RVKTXUSDT",
+   "ticker": "VKTX",
+   "typical_bp": 132.6
+  },
+  {
+   "beta": 0.97,
+   "fit": true,
+   "nights": 28,
+   "perp": "VOOUSDT",
+   "r2": 0.941,
+   "spot": "RVOOUSDT",
+   "ticker": "VOO",
+   "typical_bp": 50.9
+  },
+  {
+   "beta": 1.023,
+   "fit": true,
+   "nights": 28,
    "perp": "VRTUSDT",
    "r2": 0.993,
    "spot": "RVRTUSDT",
    "ticker": "VRT",
-   "typical_bp": 297.8
+   "typical_bp": 282.3
   },
   {
-   "beta": 1.018,
+   "beta": 1.002,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "VSTUSDT",
-   "r2": 0.99,
+   "r2": 0.985,
    "spot": "RVSTUSDT",
    "ticker": "VST",
-   "typical_bp": 142.8
+   "typical_bp": 148.8
   },
   {
    "fit": null,
@@ -2867,152 +2875,154 @@
    "why": "too few paired nights"
   },
   {
-   "beta": 1.004,
+   "beta": 1.001,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "WDCUSDT",
    "r2": 0.999,
    "spot": "RWDCUSDT",
    "ticker": "WDC",
-   "typical_bp": 376.4
+   "typical_bp": 336.5
   },
   {
-   "beta": 0.942,
+   "beta": 0.93,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "WENUSDT",
-   "r2": 0.949,
+   "r2": 0.928,
    "spot": "RWENUSDT",
    "ticker": "WEN",
-   "typical_bp": 97.7
+   "typical_bp": 92.9
+  },
+  {
+   "beta": 1.009,
+   "fit": true,
+   "nights": 28,
+   "perp": "WMTUSDT",
+   "r2": 0.986,
+   "spot": "RWMTUSDT",
+   "ticker": "WMT",
+   "typical_bp": 73.3
+  },
+  {
+   "beta": 0.969,
+   "fit": true,
+   "nights": 28,
+   "perp": "XBIUSDT",
+   "r2": 0.913,
+   "spot": "RXBIUSDT",
+   "ticker": "XBI",
+   "typical_bp": 109.8
+  },
+  {
+   "beta": 1.048,
+   "fit": true,
+   "nights": 28,
+   "perp": "XLEUSDT",
+   "r2": 0.962,
+   "spot": "RXLEUSDT",
+   "ticker": "XLE",
+   "typical_bp": 87.1
+  },
+  {
+   "beta": 1.043,
+   "fit": true,
+   "nights": 12,
+   "perp": "XLFUSDT",
+   "r2": 0.892,
+   "spot": "RXLFUSDT",
+   "ticker": "XLF",
+   "typical_bp": 49.6
+  },
+  {
+   "beta": 1.041,
+   "fit": true,
+   "nights": 28,
+   "perp": "XLKUSDT",
+   "r2": 0.992,
+   "spot": "RXLKUSDT",
+   "ticker": "XLK",
+   "typical_bp": 119.9
+  },
+  {
+   "beta": 0.928,
+   "fit": true,
+   "nights": 28,
+   "perp": "XLUUSDT",
+   "r2": 0.85,
+   "spot": "RXLUUSDT",
+   "ticker": "XLU",
+   "typical_bp": 40.8
+  },
+  {
+   "beta": 0.981,
+   "fit": true,
+   "nights": 28,
+   "perp": "XLVUSDT",
+   "r2": 0.913,
+   "spot": "RXLVUSDT",
+   "ticker": "XLV",
+   "typical_bp": 78.1
   },
   {
    "beta": 1.017,
    "fit": true,
-   "nights": 29,
-   "perp": "WMTUSDT",
-   "r2": 0.99,
-   "spot": "RWMTUSDT",
-   "ticker": "WMT",
-   "typical_bp": 79.5
-  },
-  {
-   "beta": 0.973,
-   "fit": true,
-   "nights": 29,
-   "perp": "XBIUSDT",
-   "r2": 0.916,
-   "spot": "RXBIUSDT",
-   "ticker": "XBI",
-   "typical_bp": 110.3
-  },
-  {
-   "beta": 1.039,
-   "fit": true,
-   "nights": 29,
-   "perp": "XLEUSDT",
-   "r2": 0.97,
-   "spot": "RXLEUSDT",
-   "ticker": "XLE",
-   "typical_bp": 93.4
-  },
-  {
-   "fit": null,
-   "nights": 0,
-   "perp": "XLFUSDT",
-   "spot": "RXLFUSDT",
-   "ticker": "XLF",
-   "why": "BitgetError"
-  },
-  {
-   "beta": 1.038,
-   "fit": true,
-   "nights": 29,
-   "perp": "XLKUSDT",
-   "r2": 0.989,
-   "spot": "RXLKUSDT",
-   "ticker": "XLK",
-   "typical_bp": 111.0
-  },
-  {
-   "beta": 0.888,
-   "fit": true,
-   "nights": 29,
-   "perp": "XLUUSDT",
-   "r2": 0.835,
-   "spot": "RXLUUSDT",
-   "ticker": "XLU",
-   "typical_bp": 36.9
-  },
-  {
-   "beta": 0.992,
-   "fit": true,
-   "nights": 29,
-   "perp": "XLVUSDT",
-   "r2": 0.918,
-   "spot": "RXLVUSDT",
-   "ticker": "XLV",
-   "typical_bp": 72.8
-  },
-  {
-   "beta": 1.013,
-   "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "XNDUUSDT",
-   "r2": 0.951,
+   "r2": 0.953,
    "spot": "RXNDUUSDT",
    "ticker": "XNDU",
-   "typical_bp": 380.3
+   "typical_bp": 470.7
   },
   {
-   "beta": 1.018,
+   "beta": 1.041,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "XOMUSDT",
    "r2": 0.982,
    "spot": "RXOMUSDT",
    "ticker": "XOM",
-   "typical_bp": 81.8
+   "typical_bp": 79.4
   },
   {
-   "beta": 1.065,
+   "beta": 1.068,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "XPUSDT",
    "r2": 0.969,
    "spot": "RXPUSDT",
    "ticker": "XP",
-   "typical_bp": 214.0
+   "typical_bp": 210.5
   },
   {
-   "beta": 0.997,
+   "beta": 1.006,
    "fit": true,
    "nights": 12,
    "perp": "YINNUSDT",
-   "r2": 0.971,
+   "r2": 0.976,
    "spot": "RYINNUSDT",
    "ticker": "YINN",
    "typical_bp": 66.6
   },
   {
-   "beta": 1.052,
+   "beta": 1.042,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "ZMUSDT",
-   "r2": 0.916,
+   "r2": 0.922,
    "spot": "RZMUSDT",
    "ticker": "ZM",
-   "typical_bp": 146.8
+   "typical_bp": 136.6
   },
   {
-   "beta": 0.999,
+   "beta": 1.001,
    "fit": true,
-   "nights": 29,
+   "nights": 28,
    "perp": "ZSUSDT",
-   "r2": 0.985,
+   "r2": 0.987,
    "spot": "RZSUSDT",
    "ticker": "ZS",
-   "typical_bp": 187.5
+   "typical_bp": 190.5
   }
  ],
  "hedge_cost_bp": 11.291999999999998,
