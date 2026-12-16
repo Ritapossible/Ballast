@@ -1,7 +1,7 @@
 {
  "counts": {
   "covered": 303,
-  "fitted": 296,
+  "fitted": 298,
   "rtokens": 3090,
   "uncovered": 2787
  },
@@ -575,12 +575,14 @@
    "typical_bp": 132.4
   },
   {
-   "fit": null,
-   "nights": 0,
+   "beta": 0.976,
+   "fit": true,
+   "nights": 28,
    "perp": "CGNXUSDT",
+   "r2": 0.947,
    "spot": "RCGNXUSDT",
    "ticker": "CGNX",
-   "why": "BitgetError"
+   "typical_bp": 153.0
   },
   {
    "beta": 0.99,
@@ -1443,12 +1445,14 @@
    "typical_bp": 74.2
   },
   {
-   "fit": null,
-   "nights": 0,
+   "beta": 1.115,
+   "fit": true,
+   "nights": 28,
    "perp": "KODUSDT",
+   "r2": 0.907,
    "spot": "RKODUSDT",
    "ticker": "KOD",
-   "why": "BitgetError"
+   "typical_bp": 179.8
   },
   {
    "beta": 0.973,
@@ -3024,7 +3028,7 @@
   }
  ],
  "hedge_cost_bp": 11.291999999999998,
- "measured_on": "2026-12-15",
+ "measured_on": "2026-12-16",
  "uncovered": [
   "AAGIY",
   "AAMI",
