@@ -4,10 +4,10 @@
   "beta_names": 12,
   "exit_cost_bp": 20.0,
   "funding": {
-    "max_bp": 2.6,
+    "max_bp": 2.57,
     "max_name": "NVDA",
     "mean_bp": 0.74,
-    "measured_on": "2026-12-16",
+    "measured_on": "2026-12-17",
     "min_bp": -0.19,
     "min_name": "COST",
     "names": 12,
@@ -15,7 +15,7 @@
   },
   "hedge_cost_bp": 11.3,
   "hedge_cost_gross_bp": 12.0,
-  "measured_on": "2026-12-16",
+  "measured_on": "2026-12-17",
   "median_r2": 0.982,
   "median_tail_cut_pct": 88,
   "oos": {
